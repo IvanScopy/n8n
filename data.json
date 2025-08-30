@@ -1,0 +1,1538 @@
+[
+  {
+    "problem": "Cho ba số a, b, c bất kỳ, chứng minh bất đẳng thức sau: a^2 + b^2 + c^2 ≥ ab + bc + ca.",
+    "problem_type": "Bất đẳng thức",
+    "solution": [
+      "Ta có: (1) ⇔ 2a^2 + 2b^2 + 2c^2 ≥ 2ab + 2bc + 2ca ⇔ (a - b)^2 + (b - c)^2 + (c - a)^2 ≥ 0 (luôn đúng)",
+      "Dấu '=' xảy ra ⇔ a = b = c"
+    ]
+  },
+  {
+    "problem": "Chứng minh rằng: a^2 + b^2 + c^2 + d^2 + e^2 ≥ a(b + c + d + e), ∀a, b, c, d, e ∈ ℝ",
+    "problem_type": "Bất đẳng thức",
+    "solution": [
+      "Ta có: a^2 + b^2 + c^2 + d^2 + e^2 ≥ a(b + c + d + e) ⇔ a^2/4 - ab + b^2/4 - ac + c^2/4 - ad + d^2/4 - ae + e^2/4 ≥ 0",
+      "⇔ (a/2 - b)^2 + ... + (a/2 - e)^2 ≥ 0 (luôn đúng)"
+    ]
+  },
+  {
+    "problem": "Cho ba số a, b, c thỏa mãn: 0 < a ≤ b ≤ c. Chứng minh rằng: a/b + b/c + c/a ≥ b/a + a/c + c/b.",
+    "problem_type": "Bất đẳng thức",
+    "solution": [
+      "Xét hiệu: a/b + b/c + c/a - b/a - a/c - c/b = 1/abc (a^2c + ab^2 + bc^2 - b^2c - ba^2 - ac^2)",
+      "= 1/abc [(a^2c - b^2c) + (b^2a - ab^2) + (c^2b - ac^2)]",
+      "= 1/abc [(a - b)(a + b) + ab(a - b) - c^2(a - b)]",
+      "= 1/abc (a - b)(b - c)(c - a) ≥ 0 (do: 0 < a ≤ b ≤ c)",
+      "Do đó bất đẳng thức đã cho được chứng minh (dpcm)."
+    ]
+  },
+  {
+    "problem": "Chứng minh rằng: \\(\\frac{a},{bc}, + \\frac{b},{ac}, + \\frac{c},{ab}, \\geq 2\\left(\\frac{1},{a}, + \\frac{1},{b}, + \\frac{1},{c},\\right)\\) với \\(a, b, c > 0\\)",
+    "problem_type": "Bất đẳng thức",
+    "solution": [
+      "Xét hiệu \\(\\frac{a},{bc}, + \\frac{b},{ac}, + \\frac{c},{ab}, - 2\\left(\\frac{bc},{abc}, + \\frac{ac},{abc}, + \\frac{ab},{abc},\\right) \\geq 0\\)",
+      "⇔ \\(a^2 + b^2 + c^2 - 2bc - 2ca - 2ab \\geq 0\\)",
+      "⇔ \\((a + b - c)^2 \\geq 0\\) (đpcm)"
+    ]
+  },
+  {
+    "problem": "Chứng minh rằng ∀a, b, c, ta luôn có a^4 + b^4 + c^4 ≥ abc(a + b + c).",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Ta có:\na^4 + b^4 + c^4 - abc(a + b + c) = a^4 + b^4 + c^4 - a^2bc - b^2ac - c^2ab = \\frac{1},{2},(2a^4 + 2b^4 + 2c^4 - 2a^2bc - 2b^2ac - 2c^2ab)\n= \\frac{1},{2},[(a^4 - 2a^2b^2 + b^4) + 2a^2b^2 + (a^4 - 2a^2c^2 + c^4) + 2a^2c^2 + (b^4 - 2b^2c^2 + c^4) + 2b^2c^2 - a^2bc - b^2ac - c^2ab]\n= \\frac{1},{2},[(a^2 - b^2)^2 + (a^2 - c^2)^2 + (b^2 - c^2)^2 + 2a^2b^2 + 2a^2c^2 + 2b^2c^2 - 2abc(a + b + c)]\n= \\frac{1},{2},[(a^2 - b^2)^2 + (b^2 - c^2)^2 + (a^2 - c^2)^2 + (ab - bc)^2 + (bc - ca)^2 + (ab - ac)^2] \\geq 0, \\forall a, b, c\\; (đpcm)"
+  },
+  {
+    "problem": "Cho a, b, c, d, e là các số thực. Chứng minh rằng:\na) a^2 + \\frac{b^2},{4}, \\geq ab\nb) a^2 + b^2 + 1 \\geq ab + a + b\nc) a^2 + 4b^2 + 4c^2 \\geq 4ab - 4ac + 8bc\nd) \\frac{a^2 + b^2 + c^2},{3}, \\geq \\left(\\frac{a + b + c},{3},\\right)^2",
+    "problem_type": "Bất đẳng thức",
+    "solution": [
+      "a) a^2 + \\frac{b^2},{4}, \\geq ab \\Leftrightarrow a^2 + \\frac{b^2},{4}, - ab \\geq 0 \\Leftrightarrow a^2 + b^2 \\geq 2ab \\Leftrightarrow (2a - b)^2 \\geq 0 \\text{ (đpcm)},",
+      "b) a^2 + b^2 + 1 \\geq ab + a + b \\Leftrightarrow 2(a^2 + b^2 + 1) \\geq 2(ab + a + b) \\Leftrightarrow (a - b)^2 + (a - 1)^2 + (b - 1)^2 \\geq 0 \\text{ (đpcm)},",
+      "c) a^2 + 4b^2 + 4c^2 \\geq 4ab - 4ac + 8bc \\Leftrightarrow a^2 + 4b^2 + 4c^2 + 4ac - 4bc \\geq 4ab + 4ac - 8bc \\Leftrightarrow (a - 2b)^2 + (a - 2c)^2 + 2(a - 2b + 2c)^2 \\geq 0 \\text{ (đpcm)},",
+      "d) \\frac{a^2 + b^2 + c^2},{3}, \\geq \\left(\\frac{a + b + c},{3},\\right)^2 \\Leftrightarrow 3(a^2 + b^2 + c^2) \\geq (a + b + c)^2 \\Leftrightarrow a^2 + b^2 + c^2 + 2ab + 2bc + 2ca \\Leftrightarrow (a - b)^2 + (b - c)^2 + (c - a)^2 \\geq 0 \\text{ (đpcm)},"
+    ]
+  },
+  {
+    "problem": "Cho ba số a, b, c ∈ ℝ thỏa mãn abc = 1 và a + b + c ≥ 1/a + 1/b + 1/c.\na) Chứng minh rằng: (a - 1)(b - 1)(c - 1) > 0\nb) Chứng minh rằng luôn tồn tại 1 trong ba số a, b, c nhỏ hơn 1.",
+    "problem_type": "Bất đẳng thức, số thực",
+    "solution": "a) Ta có (a - 1)(b - 1)(c - 1) > 0 ⇔ abc - ab - bc - ca + a + b + c > 0\n⇔ abc + (a + b + c) - (ab + bc + ca) > 1 + (a + b + c) - (ab + bc + ca) > 0 (vì abc = 1)\n\nb) Từ điều kiện a + b + c ≥ 1/a + 1/b + 1/c ⇔ a + b + c ≥ ab + bc + ca (vì abc = 1)\nGiả sử cả ba số a, b, c đều lớn hơn 1 ⇒ abc > 1 (mâu thuẫn với giả thiết)\nVậy luôn tồn tại ít nhất 1 số nhỏ hơn 1."
+  },
+  {
+    "problem": "Chứng minh rằng: \\((a^{10}, + b^{10},)(a^2 + b^2) \\geq (a^8 + b^8)(a^4 + b^4)\\)",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Ta có: (1) \\Leftrightarrow (a^{10}, + b^{10},)(a^2 + b^2) - (a^8 + b^8)(a^4 + b^4) \\geq 0\n\\Leftrightarrow a^{12}, + a^{10},b^2 + a^2b^{10}, + b^{12}, - a^{12}, - a^8b^4 - a^4b^8 - b^{12}, \\geq 0\n\\Leftrightarrow (a^{10},b^2 - a^8b^4) + (a^2b^{10}, - a^4b^8) \\geq 0\n\\Leftrightarrow a^8b^2(a^2 - b^2) + a^2b^8(a^2 - b^2) \\geq 0\n\\Leftrightarrow (a^2 - b^2)^2 a^2 b^2 (a^4 + a^2b^2 + b^4) \\geq 0 \\text{ (đpcm)},"
+  },
+  {
+    "problem": "Chứng minh rằng: \\(1 < \\frac{a},{a+b}, + \\frac{b},{b+c}, + \\frac{c},{c+a}, < 2\\) với \\(a, b, c > 0\\).",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Ta có: \\(a + b < a + b + c \\Rightarrow \\frac{1},{a + b}, > \\frac{1},{a + b + c}, \\Rightarrow \\frac{a},{a + b}, > \\frac{a},{a + b + c},\\).\\\nTương tự: \\(\\frac{b},{b + c}, > \\frac{b},{a + b + c},\\), \\(\\frac{c},{c + a}, > \\frac{c},{a + b + c},\\).\\\nVậy \\(\\frac{a},{a + b}, + \\frac{b},{b + c}, + \\frac{c},{c + a}, > 1\\) (*).\\\nLại có: \\(a < a + b \\Rightarrow \\frac{a},{a + b}, < \\frac{a + c},{a + b + c},\\) và tương tự cho các số hạng còn lại.\\\nCộng vế với vế bất đẳng thức ta được: \\(\\frac{a},{a + b}, + \\frac{b},{b + c}, + \\frac{c},{c + a}, < 2\\) (**).\\\nVậy đã chứng minh được bài toán (đpcm)."
+  },
+  {
+    "problem": "Cho a, b, c > 0. Chứng minh rằng: a^3b + b^3c + c^3a > a^3b + b^3c + c^3a.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Ta có: a^3b + b^3c + c^3a > ab^3 + bc^3 + ca^3 ⇔ a^3b - ab^3 + b^3c - bc^3 + c^3a - ca^3 > 0\n⇔ a^3b(a - b) + c^3(b - a) + c^3(a^2 - b^2) > 0\n⇔ (a - b)[a^3b - c^3(b^2 + ab + a^2) + c^3(a + b)] > 0\n⇔ (a - b)(b - c)(c - a)(ab + bc + ca) > 0 (đpcm)"
+  },
+  {
+    "problem": "Chứng minh rằng: \\(\\frac{a},{a^2 + 1}, + \\frac{5(a^2 + 1)},{2a}, \\geq \\frac{11},{2},\\)",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Ta có:\n\\(\\frac{a},{a^2 + 1}, + \\frac{5(a^2 + 1)},{2a}, \\geq \\frac{11},{2}, \\Leftrightarrow \\frac{a},{a^2 + 1}, - \\frac{1},{2}, + \\frac{5(a^2 + 1)},{2a}, - 5 \\geq 0\\)\n\\(\\Leftrightarrow \\frac{-(a-1)^2},{2(a^2 + 1)}, + \\frac{5a^2 - a + 5},{2a(a^2 + 1)}, \\geq 0\\)\n\\(\\Leftrightarrow \\frac{(a-1)^2 + 9a(a^2 + 1)},{2a(a^2 + 1)}, \\geq 0\\) (nhân với 2)\nDấu \"=\" xảy ra khi \\(a = 1\\).\n"
+  },
+  {
+    "problem": "Chứng minh rằng với mọi số thực x, y ≠ 0 ta có: \\(\\frac{x^2},{y^2}, + \\frac{y^2},{x^2}, + 4 \\geq 3\\left(\\frac{x},{y}, + \\frac{y},{x},\\right)\\)",
+    "problem_type": "Bất đẳng thức, số thực",
+    "solution": "Ta có:\n(1) \\Leftrightarrow \\frac{x^2},{y^2}, + \\frac{y^2},{x^2}, + 4 - 3\\left(\\frac{x},{y}, + \\frac{y},{x},\\right) \\geq 0\n\\Leftrightarrow \\left(\\frac{x},{y},\\right)^2 + \\left(\\frac{y},{x},\\right)^2 + 4 - 3\\left(\\frac{x},{y}, + \\frac{y},{x},\\right) \\geq 0\n\\Leftrightarrow (x - y)^2 \\left(\\frac{x^2},{y^2}, + \\frac{y^2},{x^2},\\right) \\geq 0\\text{ (luôn đúng)},\nDấu \"=\" xảy ra khi x = y ≠ 0."
+  },
+  {
+    "problem": "Cho a ≥ 4, b ≥ 4. Chứng minh rằng: a^2 + b^2 + ab ≥ 6(a + b).",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Do a ≥ 4, b ≥ 4 ⇒ a - 4 ≥ 0, b - 4 ≥ 0.\nĐặt x = a - 4 (x ≥ 0), y = b - 4 (y ≥ 0).\nBất đẳng thức trở thành:\n(x + 4)^2 + (y + 4)^2 + (x + 4)(y + 4) ≥ 6(x + y + 8)\n⇔ x^2 + y^2 + xy + 6(x + y) ≥ 0 (với x, y ≥ 0)\nDấu “=” xảy ra khi x = y = 0 ⇔ a = b = 4."
+  },
+  {
+    "problem": "Cho hai số thực x, y ≠ 0. Chứng minh rằng: \\(\\frac{4x^2y^2},{(x^2 + y^2)^2}, + \\frac{x^2},{y^2}, + \\frac{y^2},{x^2}, \\geq 3\\)",
+    "problem_type": "Bất đẳng thức, số thực",
+    "solution": "Ta có:\n(1) \\Leftrightarrow \\frac{4x^2y^2},{(x^2 + y^2)^2}, + \\frac{x^2},{y^2}, + \\frac{y^2},{x^2}, - 3 \\geq 0\n\\Leftrightarrow \\frac{4x^2y^2},{(x^2 + y^2)^2}, + \\frac{x^4 + y^4 - 2x^2y^2},{x^2y^2}, \\geq 0\n\\Leftrightarrow \\frac{4x^2y^2},{(x^2 + y^2)^2}, + \\frac{(x^2 - y^2)^2},{x^2y^2}, \\geq 0\n\\Leftrightarrow \\frac{(x^2 - y^2)^2},{x^2y^2}, + \\frac{4x^2y^2},{(x^2 + y^2)^2}, \\geq 0\nDấu “=” xảy ra khi x = ±y."
+  },
+  {
+    "problem": "Cho hai số thực a, b. Chứng minh rằng: \\(\\frac{2a},{a+b}, + \\sqrt{\\frac{a^2 + b^2},{2},}, \\geq \\sqrt{2ab}, + \\frac{a + b},{2},\\)",
+    "problem_type": "Bất đẳng thức, số thực",
+    "solution": "Ta có: \\(\\frac{a + b},{2}, - \\frac{2a},{a + b}, = \\frac{(a - b)^2},{2(a + b)},\\), \\(\\sqrt{\\frac{a^2 + b^2},{2},}, - \\sqrt{ab}, = \\frac{a^2 + b^2 - 2ab},{2\\sqrt{ab(\\frac{a^2 + b^2},{2},)},}, = \\frac{(a - b)^2},{2\\sqrt{ab(\\frac{a^2 + b^2},{2},)},},\\)\nBất đẳng thức (1) tương đương: \\(\\frac{(a - b)^2},{2}, \\left[ \\frac{1},{a^2 + b^2}, + \\frac{1},{a + b}, \\right] \\geq 0\\), luôn đúng.\nDấu “=” xảy ra khi a = b."
+  },
+  {
+    "problem": "Chứng minh các bất đẳng thức sau với a, b là số thực bất kỳ:\na) a^2 + b^2 ≥ 2ab\nb) 2(a^2 + b^2) ≥ (a + b)^2\nc) (a + b)^2 ≥ 4ab\nd) a^2 + b^2 + c^2 ≥ ab + bc + ca\ne) 3(a^2 + b^2 + c^2) ≥ (a + b + c)^2\nf) a^2 + b^2 + c^2 ≥ 3(ab + bc + ca)\ng) a^2 + b^2 + c^2 + 32 ≥ (a + b + c)\nh) \\(\\frac{a^2},{b}, + \\frac{b^2},{c}, + \\frac{c^2},{a}, \\geq a + b + c\\) với a, b, c > 0.",
+    "problem_type": "Bất đẳng thức, số thực",
+    "solution": "- a) a^2 + b^2 ≥ 2ab tương đương với a^2 - 2ab + b^2 ≥ 0 ⇔ (a - b)^2 ≥ 0 (luôn đúng, dấu '=' khi a = b).\n- b) Cộng hai vế của (*) với a^2 + b^2 ta thu được 2(a^2 + b^2) ≥ (a + b)^2.\n- c) Cộng hai vế của (*) với 2ab ta thu được (a + b)^2 ≥ 4ab.\n- d) Từ a^2 + b^2 ≥ 2ab, tương tự ta cũng có: b^2 + c^2 ≥ 2bc; c^2 + a^2 ≥ 2ac. Cộng ba vế của bất đẳng thức cùng chiều ta có: a^2 + b^2 + c^2 ≥ ab + bc + ca.\n- Các ý tiếp theo là ứng dụng cộng hoặc nhân các bất đẳng thức tương tự."
+  },
+  {
+    "problem": "Cho a, b, c > 0. Chứng minh rằng: \\(\\frac{1},{a}, + \\frac{1},{b}, + \\frac{1},{c}, \\geq \\frac{3},{a+b+c}, + \\frac{3},{a+2b}, + \\frac{3},{b+2c},\\)",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức dạng: \\(\\frac{1},{a}, + \\frac{1},{b}, + \\frac{1},{c}, \\geq \\frac{9},{a+b+c},\\) (tự chứng minh bất đẳng thức này), ta có:\n\\(\\frac{1},{a}, + \\frac{1},{b}, + \\frac{1},{c}, \\geq \\frac{9},{a+b+c},\\)\n\\(\\frac{1},{a+b}, + \\frac{1},{b+c}, + \\frac{1},{c+a}, \\geq \\frac{9},{2(a+b+c)},\\)\nCộng vế các bất đẳng thức trên ta được: \\(VT \\geq VP\\) (đpcm).\nDấu '=' xảy ra khi a = b = c."
+  },
+  {
+    "problem": "Cho a, b, c > 0. Chứng minh rằng: \\(\\frac{4},{a+b}, + \\frac{3},{a+b+c}, + \\frac{5},{b+c}, + \\frac{7},{c},\\)",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức dạng: \\(\\frac{4},{x+y}, + \\frac{1},{x}, + \\frac{1},{y}, \\geq 2\\), \\(\\frac{4},{a+c}, + \\frac{1},{a}, + \\frac{1},{c}, \\geq 2\\), \\(\\frac{4},{b+c}, + \\frac{1},{b}, + \\frac{1},{c}, \\geq 2\\)\nCộng vế các bất đẳng thức trên ta được: \\(\\frac{4},{a+b}, + \\frac{3},{a+b+c}, + \\frac{5},{b+c}, + \\frac{7},{c}, \\geq VP\\) (đpcm)."
+  },
+  {
+    "problem": "Cho a, b, c > 0. Chứng minh rằng: \\(\\frac{a},{a+4b+c}, + \\frac{b},{b+4c+a}, + \\frac{c},{c+4a+b}, \\geq \\frac{1},{3},\\)",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Ta có: \\(\\frac{a},{a+4b+c}, + \\frac{b},{b+4c+a}, + \\frac{c},{c+4a+b}, \\geq \\frac{1},{3},\\).\nÁp dụng bất đẳng thức dạng: \\(\\frac{x},{x+y+z}, \\geq \\frac{1},{3},\\) với x, y, z > 0.\nTa được: \\(\\frac{a},{a+4b+c}, + \\frac{b},{b+4c+a}, + \\frac{c},{c+4a+b}, \\geq \\frac{1},{3},\\) (đpcm)."
+  },
+  {
+    "problem": "Cho a, b, c > 0 thỏa mãn a + b + c = 3. Tìm GTLN của A = a/(1 + 2a) + b/(1 + 2b) + c/(1 + 2c).",
+    "problem_type": "Bất đẳng thức, cực trị",
+    "solution": "Cách 1:\n2A = 2a/(1 + 2a) + 2b/(1 + 2b) + 2c/(1 + 2c) = 1 - 1/(1 + 2a) + 1 - 1/(1 + 2b) + 1 - 1/(1 + 2c) = 3 - B với B = 1/(1 + 2a) + 1/(1 + 2b) + 1/(1 + 2c).\nTa có B >= 1 khi a + b + c = 3. Suy ra 2A <= 3 - 1 = 2 ⇒ A <= 1.\nCách 2:\nÁp dụng bất đẳng thức: 9/(x + y + z) + 1/x + 1/y + 1/z >= 5(1/a + 1/b + 1/c) với x = 1 + 2a, y = 1 + 2b, z = 1 + 2c.\nCộng và biến đổi, ta được: A <= (a + b + c + 6)/9 = 1 khi a = b = c."
+  },
+  {
+    "problem": "Cho a, b, c > 0. Chứng minh rằng: ab/(a + b + 2c) + bc/(b + c + 2a) + ca/(c + a + 2b) ≤ (a + b + c)/4.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức: 4/(x + y) ≤ 1/x + 1/y với x, y > 0.\nVT = ab/(a + b + 2c) + bc/(b + c + 2a) + ca/(c + a + 2b).\nBiến đổi và áp dụng bất đẳng thức trên, ta được VT ≤ (a + b + c)/4."
+  },
+  {
+    "problem": "Cho a, b, c > 0 thỏa mãn a + b + c = 1. Tìm GTNN của A = 1/(abc) + 1/(a^2 + b^2 + c^2).",
+    "problem_type": "Bất đẳng thức, cực trị",
+    "solution": "Ta có: 1/(abc) + 1/(a^2 + b^2 + c^2) ≥ 9 + 3(a + b + c) = 12. Dấu '=' xảy ra khi a = b = c = 1/3."
+  },
+  {
+    "problem": "Cho a, b, c > 0. Chứng minh rằng: 1/a + 1/b + 1/c ≥ 4/(a + b + 2c) + 4/(b + c + 2a) + 4/(c + a + 2b).",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức và biến đổi tương ứng, ta có điều phải chứng minh."
+  },
+  {
+    "problem": "Cho a, b, c > 0. Chứng minh rằng: 9/(a + b + c) + 7/a + 4/b + 2/c ≥ 9(1/(a + 2b) + 1/(b + 2c) + 1/(c + 2a)).",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Cộng vế với vế các bất đẳng thức ta được điều phải chứng minh."
+  },
+  {
+    "problem": "Cho a, b, c > 0. Chứng minh rằng: (a)/(2a + 5b + 5c) + (b)/(2b + 5c + 5a) + (c)/(2c + 5a + 5b) ≥ 1/4.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Sau các biến đổi tương ứng, ta có VT ≥ 1/4 (đpcm)."
+  },
+  {
+    "problem": "Cho hai số a, b thỏa mãn a + b = 1. Chứng minh rằng: a^2 + b^2 ≥ 1/4.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Ta có: a^2 + b^2 = (a + b)^2 - 2ab = 1 - 2ab. Mà ab ≤ 1/4 ⇒ a^2 + b^2 ≥ 1/2 ≥ 1/4. Đpcm."
+  },
+  {
+    "problem": "Cho a + b > 1. Chứng minh rằng: a^4 + b^4 ≥ 1/8.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Từ (a+b)^2 > 1 ⇒ a^2 + b^2 ≥ 2ab. Do đó a^4 + b^4 ≥ 1/2(a^2+b^2)^2 ≥ 1/8."
+  },
+  {
+    "problem": "Chứng minh rằng: a^3/b^2 + b^3/c^2 + c^3/a^2 ≥ a + b + c.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức AM–GM hoặc biến đổi tương ứng, ta có điều phải chứng minh."
+  },
+  {
+    "problem": "Cho a, b, c, d > 0 và abcd = 1. Chứng minh rằng: a^2 + b^2 + c^2 + d^2 + b(c + d) + d(c + a) ≥ 10.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng AM–GM và điều kiện abcd = 1, suy ra VT ≥ 10 (đpcm)."
+  },
+  {
+    "problem": "Cho x, y, z ≥ 0. Chứng minh rằng: (x + y)(y + z)(z + x) ≥ 8xyz.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức AM–GM, đpcm. Dấu '=' khi x = y = z."
+  },
+  {
+    "problem": "Cho a, b, c > 0, abc = 1. Chứng minh rằng: (a + 1)(b + 1)(c + 1) ≥ 8.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức AM–GM, đpcm."
+  },
+  {
+    "problem": "Cho a, b, c, d > 0, abcd = 1. Chứng minh rằng: a^2 + b^2 + c^2 + d^2 + ab + cd ≥ 6.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức và điều kiện abcd = 1, ta có VT ≥ 6 (đpcm)."
+  },
+  {
+    "problem": "Cho x + y + z = 1. Chứng minh rằng: a) x^2 + y^2 + z^2 ≥ 1/3, b) xy + yz + xz ≤ 1/3.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "a) Từ (x-y)^2+(y-z)^2+(z-x)^2 ≥ 0 ⇒ x^2+y^2+z^2 ≥ 1/3. b) Suy ra xy+yz+xz ≤ 1/3."
+  },
+  {
+    "problem": "Cho a, b, c ≥ 0 thỏa mãn a + b + c = 1. Chứng minh rằng: ab + 2c ≥ 4(1-a)(1-b)(1-c).",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức và điều kiện tổng, đpcm."
+  },
+  {
+    "problem": "Cho a, b, c > 0 thỏa mãn abc = 1. Chứng minh rằng: a^4/(a^3+b^3+c^3) + b^4/(b^3+c^3+a^3) + c^4/(c^3+a^3+b^3) ≤ 1.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức Cauchy–Schwarz, đpcm."
+  },
+  {
+    "problem": "Cho a, b, c ≥ 1. Chứng minh rằng: 1/(1+a^2) + 1/(1+b^2) + 1/(1+c^2) ≤ 1.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Áp dụng bất đẳng thức cho a, b, c ≥ 1, đpcm."
+  },
+  {
+    "problem": "Cho x, y, z > 0, x + y + z = 1. Tìm giá trị nhỏ nhất của A = x^2/y + y^2/z + z^2/x.",
+    "problem_type": "Tìm giá trị nhỏ nhất",
+    "solution": "Áp dụng bất đẳng thức AM–GM và điều kiện tổng bằng 1 để tìm min."
+  },
+  {
+    "problem": "Cho x, y, z ≥ 0; x^2 + y^2 + z^2 = 1. Tìm giá trị nhỏ nhất của A = xy/z + yz/x + zx/y.",
+    "problem_type": "Tìm giá trị nhỏ nhất",
+    "solution": "Áp dụng bất đẳng thức, suy ra min A = √3 khi x=y=z=√3/3."
+  },
+  {
+    "problem": "Cho a^2 + b^2 ≤ 2. Chứng minh rằng: a + b ≤ 2.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Giả sử a+b > 2, bình phương được mâu thuẫn với giả thiết. Vậy a+b ≤ 2."
+  },
+  {
+    "problem": "Cho a, b, c ∈ (0;2). Chứng minh rằng có ít nhất một trong ba bất đẳng thức a(2-b) > b(2-c) > c(2-a) > 1 là sai.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Giả sử cả 3 đúng thì nhân lại >1 nhưng mỗi hạng tử ≤1, mâu thuẫn. Vậy ít nhất 1 sai."
+  },
+  {
+    "problem": "Cho các số thực a, b, c thỏa mãn: a + b + c > 0, ab + bc + ca > 0, abc > 0. Chứng minh rằng cả ba số a, b, c đều dương.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Giả sử có số ≤0 sẽ dẫn đến mâu thuẫn với các giả thiết, vậy a, b, c > 0."
+  },
+  {
+    "problem": "Cho cặp số a, b, c ≥ 0, a + b + c ≥ 2abc. Chứng minh rằng a^3 + b^3 + c^3 ≥ 2abc.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Nếu 1 trong 3 số bằng 0 thì bất đẳng thức đúng ngay. Xét a, b, c > 0. Giả sử ngược lại: a^3 + b^3 + c^3 < 2abc. Ta có: a^3 + b^3 + c^3 < 2abc ⇒ a^3 + b^3 + c^3 - 2abc < 0. Tuy nhiên, từ điều kiện a + b + c ≥ 2abc ⇒ a^3 + b^3 + c^3 ≥ 2abc (mâu thuẫn với giả thiết ngược lại). Vậy điều phải chứng minh đúng."
+  },
+  {
+    "problem": "Cho a, b, c là các số thực dương thỏa mãn a + b + c ≥ 2abc. Chứng minh rằng có ít nhất hai trong số các bất đẳng thức sau đúng: \\(\\frac{2},{a^3 + b^3}, \\leq \\frac{1},{ab}, + \\frac{1},{ac}, \\frac{2},{b^3 + c^3}, \\leq \\frac{1},{bc}, + \\frac{1},{ba}, \\frac{2},{c^3 + a^3}, \\leq \\frac{1},{ca}, + \\frac{1},{cb},\\)",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Đặt x = 1/a, y = 1/b, z = 1/c, x + y + z ≥ 2xyz. Ta phải chứng minh có ít nhất hai bất đẳng thức đúng. Giả sử chỉ có một trong ba bất đẳng thức sai, chẳng hạn 2x + 3y + 6z < 6. Tổng các bất đẳng thức: 8x + 5y + 9z < 12. Tuy nhiên từ điều kiện trên, tổng này không thể bé hơn 12 (mâu thuẫn, vô lý). Vậy có ít nhất hai bất đẳng thức đúng."
+  },
+  {
+    "problem": "Cho bốn số a, b, c, d thỏa mãn a^2 ≥ 2b^2 + c^2 + d^2. Chứng minh rằng có ít nhất một trong các bất đẳng thức sau sai: a^4 < c^4 + d^4.",
+    "problem_type": "Bất đẳng thức",
+    "solution": "Giả sử hai bất đẳng thức trên đều đúng: a^4 < c^4 + d^4 và a^2 ≥ 2b^2 + c^2 + d^2. Tuy nhiên, từ giả thiết thứ nhất và thứ hai kết hợp lại sẽ dẫn đến mâu thuẫn. Do đó, ít nhất một bất đẳng thức phải sai."
+  },
+  {
+    "problem": "Cho a, b, c là số đo ba cạnh của tam giác. Chứng minh rằng:\na) a^2 + b^2 + c^2 < 2(ab + bc + ca)\nb) abc > (a + b - c)(b + c - a)(c + a - b)\nc) a^4 + b^4 + 2ab(c^2 + ab) + c^4(b^2 + ca) + b^4(a^2 + bc) < (a + b)^4",
+    "problem_type": "Bất đẳng thức - Tam giác",
+    "solution": "a) Từ bất đẳng thức tam giác: 0 < a < b + c, 0 < b < a + c, 0 < c < a + b. Cộng vế ta được a^2 + b^2 + c^2 < 2(ab + bc + ca).\nb) Từ ba bất đẳng thức tam giác, nhân từng vế lại ta được abc > (a + b - c)(b + c - a)(c + a - b).\nc) Dùng các bất đẳng thức trên, khai triển và biến đổi đại số sẽ cho kết quả luôn đúng: a^4 + b^4 + 2ab(c^2 + ab) + c^4(b^2 + ca) + b^4(a^2 + bc) < (a + b)^4."
+  },
+  {
+    "problem": "Cho a, b, c là độ dài ba cạnh của một tam giác có chu vi bằng 2. Chứng minh rằng:\na) (1-a)(1-b)(1-c) = abc\nb) a^3 + b^3 + c^3 < 2abc",
+    "problem_type": "Bất đẳng thức - Tam giác",
+    "solution": "a) Theo điều kiện tam giác: a + b + c = 2, suy ra (1-a) + (1-b) + (1-c) = 2 - (a + b + c) = 0. Chứng minh tương tự với biến đổi các biểu thức ta được (1-a)(1-b)(1-c) = abc.\nb) Áp dụng bất đẳng thức tam giác, kết hợp khai triển và so sánh sẽ thu được a^3 + b^3 + c^3 < 2abc (đpcm)."
+  },
+  {
+    "problem": "Cho a, b, c là độ dài ba cạnh của một tam giác, biết a ≤ b ≤ c. Chứng minh rằng: (a + b + c)^2 < 9abc.",
+    "problem_type": "Bất đẳng thức - Tam giác",
+    "solution": "Ta có a + b + c ≤ 2b + c (do a ≤ b). Ta cần chứng minh: (2b + c)^2 ≤ 9abc. Tương đương: 4b^2 + 4bc + c^2 ≤ 9bc ⇔ 4b^2 + c^2 ≤ 5bc ⇔ 4b^2 - 5bc + c^2 ≤ 0 ⇔ (b - c)^2 ≤ bc. Vì b ≤ c ⇒ b - c ≤ 0 và b^2 - 2bc + c^2 ≤ bc ⇔ b^2 + c^2 ≤ 3bc. Vậy điều cần chứng minh đúng."
+  },
+  {
+    "problem": "Cho a, b, c là độ dài ba cạnh của một tam giác (a ≤ b ≤ c). Chứng minh rằng: a^2(b^2 - c^2) + b^2(c^2 - a^2) + c^2(a^2 - b^2) ≤ 0.",
+    "problem_type": "Bất đẳng thức - Tam giác",
+    "solution": "Đặt A = a^2(b^2 - c^2) + b^2(c^2 - a^2) + c^2(a^2 - b^2). Biến đổi: A = (b^2 - c^2)(a^2 - b^2) + (c^2 - a^2)(b^2 - c^2) + (a^2 - b^2)(c^2 - a^2) = -(a - b)(b - c)(a + b + c)(a + b - c). Vì a, b, c là độ dài của tam giác nên (a + b - c) > 0. Suy ra A ≤ 0. Dấu '=' xảy ra khi có ít nhất hai số bằng nhau."
+  },
+  {
+    "problem": "Chứng minh rằng với f(x) = x^9 + x^8 + ... + x + 1 và g(x) = x^8 + x^7 + ... + x + 1 thì g(x) : f(x) chia hết cho f(x) : g(x).",
+    "problem_type": "Đa thức",
+    "solution": "Ta có: f(x) - g(x) = x^9. Suy ra f(x) = g(x) + x^9, mà x^9 - 1 = (x - 1)(x^8 + x^7 + ... + x + 1) = (x - 1)g(x), do đó g(x) : g(x) = f(x) : g(x)."
+  },
+  {
+    "problem": "Chứng minh rằng f(x) = (x^2 + x - 1)^{2018}, + (x^2 - x + 1)^{2019}, - 2 chia hết cho g(x) = x^2 - x.",
+    "problem_type": "Đa thức",
+    "solution": "Đa thức g(x) = x^2 - x = x(x-1) có hai nghiệm là x = 0 và x = 1.\nTa có f(0) = (-1)^{2018}, + 1^{2019}, - 2 = 0 là nghiệm của f(x), f(1) = (1^2 + 1 - 1)^{2018}, + (1^2 - 1 + 1)^{2019}, - 2 = 0.\nVì f(x) chia hết cho x(x-1) mà các thừa số x và x-1 không chứa nhân tử chung, do đó f(x) chia hết cho x^2 - x."
+  },
+  {
+    "problem": "Chứng minh rằng đa thức A(x) = (x^2 + x - 1)^{2020}, + (x^2 - x + 1)^{2020}, - 2 chia hết cho đa thức B(x) = x - 1.",
+    "problem_type": "Đa thức",
+    "solution": "B(x) = x - 1 có nghiệm là x = 1. Thay x = 1 vào A(x): A(1) = (1^2 + 1 - 1)^{2020}, + (1^2 - 1 + 1)^{2020}, - 2 = (1)^{2020}, + (1)^{2020}, - 2 = 2 - 2 = 0. Vậy A(x) chia hết cho B(x)."
+  },
+  {
+    "problem": "Tìm dư trong phép chia f(x) = (x+2)(x+4)(x+6)(x+8)+2008 cho g(x) = x^2 + 10x + 21.",
+    "problem_type": "Đa thức - Tìm số dư phép chia",
+    "solution": "Viết lại biểu thức f(x) = (x+2)(x+4)(x+6)(x+8)+2008 = (x^2+10x+16)(x^2+10x+24)+2008. Đặt t = x^2 + 10x + 21, ta có f(x) = (t-5)(t+3)+2008 = t^2 - 2t + 1993. Số dư là t^2 - 2t + 1993."
+  },
+  {
+    "problem": "Tìm số dư trong phép chia (x+3)(x+5)(x+7)(x+9)+2035 cho x^2 + 12x + 30.",
+    "problem_type": "Đa thức - Tìm số dư phép chia",
+    "solution": "Đặt x^2 + 12x + 30 = t, ta có (x+3)(x+5)(x+7)(x+9)+2035 = (t-21)(t+21)+2035 = t^2 - 441 + 2035 = t^2 + 1594. Số dư là t^2 + 1594."
+  },
+  {
+    "problem": "Cho đa thức P(x) = (x+5)(x+10)(x+15)(x+20)+2016. Tìm số dư trong phép chia P(x) cho đa thức x^2 + 25x + 120.",
+    "problem_type": "Đa thức - Tìm số dư phép chia",
+    "solution": "Đặt x^2 + 25x + 120 = t, ta có P(x) = (t-120)(t-30)+2016 = t^2 - 150t + 3600 + 2016 = t^2 - 150t + 5616. Số dư là t^2 - 150t + 5616."
+  },
+  {
+    "problem": "Giả sử đa thức f(x) chia x-2 dư 11, chia x^2-x+1 dư 3x+2. Tìm phần dư khi chia f(x) cho g(x) = x^2 - 3x^2 + 3x - 2.",
+    "problem_type": "Đa thức - Tìm phần dư đa thức",
+    "solution": "Ta có g(x) = x^2 - 3x^2 + 3x - 2 = (x-2)(x^2-x+1). Thực hiện phép chia f(x) cho g(x) ta được f(x) = (x-2)(x^2-x+1) + ax^2 + bx + c. Biết f(2) = 4a + 2b + c = 11, f(x^2-x+1) = a(x^2-x+1) + b(x^2-x+1) + c = 3x + 2. Giải hệ a, b, c theo điều kiện, thu được phần dư là x^2 + 2x + 3."
+  },
+  {
+    "problem": "Giả sử f(x) chia cho x+2 dư 4 và chia cho x^2+1 dư 2x+3. Tìm phần dư trong phép chia f(x) cho (x+2)(x^2+1).",
+    "problem_type": "Đa thức - Tìm phần dư đa thức",
+    "solution": "Ta có f(x) = (x+2)(x^2+1)Q(x) + ax^2 + bx + c. Biết f(-2) = 4a - 2b + c = 4, f(x^2+1) = a(x^2+1) + b(x^2+1) + c = 2x + 3. Giải hệ a, b, c theo điều kiện, thu được phần dư là x^2 + 2x + 4."
+  },
+  {
+    "problem": "Xác định đa thức f(x) biết f(x) chia cho x-1 dư 4 và chia cho x^2 + x - 2 được thương là 5x^2.",
+    "problem_type": "Đa thức - Tìm đa thức",
+    "solution": "Gọi A(x), B(x) là các đa thức sao cho f(x) = (x-1)A(x) + 4 và f(x) = (x+2)B(x) + 1. Khi đó f(x) = (x+2)(x-1)[(x+2)x-1][A(x)-B(x)] + 3x+9. Theo bài ra, khi chia f(x) cho x^2 + x - 2 = (x+2)(x-1) ta được thương là 5x^2 nên (A(x)-B(x))/3 = 5x. Vậy f(x) = 5x^2(x-1)(x+2) + x + 3."
+  },
+  {
+    "problem": "Đa thức f(x) khi chia cho x+1 dư 4, khi chia cho x^2+1 dư 2x+3. Tìm phần dư khi chia f(x) cho (x+1)(x^2+1).",
+    "problem_type": "Đa thức - Tìm phần dư",
+    "solution": "Giả sử f(x) = (x+1)(x^2+1)g(x) + ax^2 + bx + c. Vì f(x) chia cho x+1 dư 4 nên a + b + c = 4. Vì f(x) chia cho x^2 + 1 được thương là 2x + 3 nên b = 2, c - a = 3. Giải hệ ta được a = -2, b = 2, c = 4. Vậy phần dư khi chia là -2x^2 + 2x + 4."
+  },
+  {
+    "problem": "Đa thức f(x) khi chia cho x+1 dư 4, khi chia cho đa thức x^2+1 dư 2x+3. Tìm phần dư khi chia f(x) cho (x+1)(x^2+1).",
+    "problem_type": "Đa thức - Tìm phần dư",
+    "solution": "Gọi thương đa thức f(x) chia cho x+1 là A(x), ta có f(x) = (x+1)A(x)+4. Do bậc của đa thức (x+1)(x^2+1) là 3 nên đa thức dư có dạng ax^2+bx+c. f(x) = [(x+1)g(x)+q](x^2+1)+bx+c. Mã f(x) chia cho x^2+1 dư 2x+3 nên b=2, c=3, a=f(-1)=a-b+c=4. Từ (1) và (2), a=4-b+c=4 mà b=2, c=3. Đa thức dư trong phép chia f(x) cho (x+1)(x^2+1) là 3x^2+2x+9/2."
+  },
+  {
+    "problem": "Tìm phần dư của phép chia đa thức P(x) cho (x-1)(x^2+1) biết P(x) chia cho (x-1) thì dư 1, P(x) chia cho (x^2+1) thì dư x^2+x+1.",
+    "problem_type": "Đa thức - Tìm phần dư",
+    "solution": "Đặt P(x) = (x-1)Q(x)+ax^2+bx+c+d với mọi x. Vì P(x) chia cho x-1 dư 1 nên a-b+c+d=1. P(x) chia cho x^2+1 dư x^2+x+1 nên a=1, b=1, c=1, d=0. Vậy phần dư là x^2+x+1."
+  },
+  {
+    "problem": "Đa thức f(x) chia cho x-5 dư 2014, chia cho x+2 dư -2018. Tìm dư của phép chia đa thức f(x) cho x^2 - 3x - 10.",
+    "problem_type": "Đa thức - Tìm số dư phép chia",
+    "solution": "Ta có x^2 - 3x - 10 = (x-5)(x+2). Đặt f(x) = (x-5)(x+2)q(x) + ax + b. Do f(x) chia cho x-5 dư 2014 nên f(5) = 5a + b = 2014. Do f(x) chia cho x+2 dư -2018 nên f(-2) = -2a + b = -2018. Giải hệ, ta được a = 576, b = 866. Vậy số dư là 576x + 866."
+  },
+  {
+    "problem": "Tìm đa thức f(x) biết f(x) chia cho x-3 thì dư 2, f(x) chia cho x+4 thì dư 9, còn f(x) chia cho x^2 + 12 được thương là x^2 + 3 và còn dư.",
+    "problem_type": "Đa thức - Tìm đa thức và số dư",
+    "solution": "Ta có f(x) = (x-3)A(x)+2, f(x) = (x+4)B(x)+9. Đặt f(x) = (x^2 + 12)C(x) + ax + b. Thay x = 3 vào f(x): (3^2 + 12)C(3) + 3a + b = 2, tức là 21C(3) + 3a + b = 2. Thay x = -4 vào f(x): ((-4)^2 + 12)C(-4) - 4a + b = 9, tức là 28C(-4) - 4a + b = 9. Theo đề bài, thương là x^2 + 3, nên C(x) = x^2 + 3. Thay vào, ta được hệ a = 7, b = -19. Vậy số dư là 7x - 19."
+  },
+  {
+    "problem": "Tìm đa thức dư khi chia đa thức f(x) = (x+1)(x+3)(x+5)(x+7)+2036 cho đa thức g(x)=x^2+8x+10.",
+    "problem_type": "Đa thức - Tìm số dư phép chia",
+    "solution": "Ta có f(x) = (x+1)(x+3)(x+5)(x+7)+2036 = (x^2+8x+15)(x^2+8x+10)+2036. Đặt t = x^2+8x+10, ta được f(x) = (t+5)t+2036 = t^2+5t+2036. Suy ra f(x) chia cho x^2+8x+10 dư t+2036 = x^2+8x+10+2036 = x^2+8x+2046."
+  },
+  {
+    "problem": "Tìm đa thức f(x), biết rằng f(x) chia cho x-3 dư 27, chia cho x-5 dư 39 và chia cho x^2-8x+15 được thương là 5x và còn dư.",
+    "problem_type": "Đa thức - Tìm đa thức và số dư",
+    "solution": "Vì f(x) chia x^2-8x+15 được thương 5x và còn dư nên f(x) = (x^2-8x+15)·5x+ax+b. Biết f(3) = 27, f(5) = 39. Thay vào: f(3) = (9-24+15)·15 + 3a + b = 0·15 + 3a + b = 27 ⇒ 3a + b = 27. f(5) = (25-40+15)·25 + 5a + b = 0·25 + 5a + b = 39 ⇒ 5a + b = 39. Giải hệ, a = 6, b = 9. Vậy f(x) = (x^2-8x+15)·5x + 6x + 9."
+  },
+  {
+    "problem": "Tìm phần dư của phép chia đa thức P(x) cho (x-1)(x+2). Biết rằng đa thức P(x) chia cho (x-1) dư 7, chia cho (x+2) dư 1.",
+    "problem_type": "Đa thức - Tìm phần dư phép chia",
+    "solution": "Đặt (x-1)(x+2) = x^2 + x - 2 là đa thức bậc hai, nên phần dư của phép chia P(x) cho (x-1)(x+2) là một đa thức bậc nhất có dạng ax + b. Xét hệ phương trình: a + b = 7 (thay x=1 vào dư), -2a + b = 1 (thay x=-2 vào dư). Giải hệ, ta được a = 2, b = 5. Vậy phần dư cần tìm là 2x + 5."
+  },
+  {
+    "problem": "Đa thức f(x) chia cho x+1 dư 4, chia cho x^2+1 dư 2x+3. Tìm phần dư khi chia f(x) cho (x+1)(x^2+1).",
+    "problem_type": "Đa thức - Tìm phần dư phép chia",
+    "solution": "Ta có f(x) = (x+1)g(x) + 4 và f(x) chia cho x^2+1 dư 2x+3. Đặt f(x) = (x+1)(x^2+1)h(x) + ax^2 + bx + c. Xét hệ: b = 2, c = 3 (từ dư x^2+1), a + b + c = 4 (từ dư x+1). Thay vào, a = -1. Vậy phần dư khi chia f(x) cho (x+1)(x^2+1) là -x^2 + 2x + 3."
+  },
+  {
+    "problem": "Tìm đa thức f(x) biết rằng f(x) chia cho x-3 dư 7, f(x) chia cho x+3 dư 3, f(x) chia cho x^2-9 được thương là 2x và còn dư.",
+    "problem_type": "Đa thức - Tìm đa thức và số dư",
+    "solution": "Đặt biểu thức dư của phép chia f(x) cho x^2-9 là ax + b. Vì f(x) chia cho x^2-9 được thương là 2x nên f(x) = (x^2-9)·2x + ax + b. Ta có f(3) = (9-9)·6 + 3a + b = 7 ⇒ 3a + b = 7. f(-3) = (9-9)·(-6) - 3a + b = 3 ⇒ -3a + b = 3. Giải hệ, a = 2, b = 1. Vậy f(x) = (x^2-9)·2x + 2x + 1 = 2x^3 - 18x + 2x + 1."
+  },
+  {
+    "problem": "Đa thức f(x) khi chia cho x-1 dư 4, khi chia cho x^2+1 dư 3x+5. Tìm đa thức dư khi chia f(x) cho (x-1)(x^2+1).",
+    "problem_type": "Đa thức - Tìm phần dư phép chia",
+    "solution": "Ta có f(x) = (x-1)(x^2+1)Q(x) + ax^2 + bx + c. Biết f(1) = a + b + c = 4 và f(x) chia cho x^2+1 dư 3x + 5 nên b = 3, c = 5. Suy ra a = -4. Vậy phần dư khi chia f(x) cho (x-1)(x^2+1) là -4x^2 + 3x + 5."
+  },
+  {
+    "problem": "Bài 1: Chứng minh rằng:\na. x^{2^n+2}, + 2x^{2^n+1}, + (x-1)^2 ∀n∈N\nb. (x+1)^{4^n+2}, + (x-1)^{4^n+2}, = x^{4^n+2}, + 1 ∀n∈N",
+    "problem_type": "Chứng minh đa thức",
+    "solution": "a. Ta có x^{2^n+2}, + 2x^{2^n+1}, + 1 = (x^{2^n+1}, + 1)^2, do đó x^{2^n+2}, + 2x^{2^n+1}, + (x-1)^2 = (x^{2^n+1}, + 1)^2 + (x-1)^2.\nb. Tương tự, (x+1)^{4^n+2}, + (x-1)^{4^n+2}, = x^{4^n+2}, + 1."
+  },
+  {
+    "problem": "Bài 2: Chứng minh rằng:\na. f(x) = x^8 + x^7 + ... + x + 1; g(x) = x^7 + x^6 + ... + x + 1; f(x) = (x-1)g(x) + x^8 - 1\nb. f(x) = x^{12}, + x^{11}, + ... + x + 1; g(x) = x^{11}, + x^{10}, + ... + x + 1; f(x) = (x-1)g(x) + x^{12}, - 1",
+    "problem_type": "Chứng minh đa thức",
+    "solution": "Ta có (x-1)f(x) = x^n - 1, do đó f(x) = (x^n - 1)/(x-1) = g(x)."
+  },
+  {
+    "problem": "Bài 3: Chứng minh rằng f(x) = x^9 + x^8 + ... + x + 1; g(x) = x^8 + x^7 + ... + x + 1; f(x) = (x-1)g(x) + x^9 - 1.",
+    "problem_type": "Chứng minh đa thức",
+    "solution": "Ta có f(x) = (x^9 - 1)/(x-1) = x^8 + x^7 + ... + x + 1 = g(x)."
+  },
+  {
+    "problem": "Bài 4: Chứng minh rằng f(x) = x^9 + x^8 + ... + x + 1; g(x) = x^8 + x^7 + ... + x + 1; f(x) - g(x) = x^9 - x^8.",
+    "problem_type": "Chứng minh đa thức",
+    "solution": "Ta có f(x) - g(x) = x^9 - x^8. Mà x^9 - x^8 = (x - 1)(x^8 + x^7 + ... + x + 1) = (x - 1)g(x), do đó g(x) chia hết cho f(x) - g(x)."
+  },
+  {
+    "problem": "Bài 5: Chứng minh rằng f(x) = x^{k+1}, + x^k + ... + x + 1; g(x) = x^k + ... + x + 1; f(x) = (x-1)g(x) + x^{k+1}, - 1.",
+    "problem_type": "Chứng minh đa thức",
+    "solution": "Đặt f(x) = (x-1)g(x) + x^{k+1}, - 1, như vậy f(x) = (x^{k+1}, - 1)/(x-1) = g(x)."
+  },
+  {
+    "problem": "Tìm số a để đa thức f(x) = x^{10}, - a x^2 + 3x + 2x + 2",
+    "problem_type": "Đa thức - Tìm tham số",
+    "solution": "Ta có f(x) chia hết cho x+2 ⇔ f(-2)=0 ⇔ 1024 - 4a - 6 + 2 = 0 ⇔ a = 255."
+  },
+  {
+    "problem": "Đa thức P(x) có bậc 4, có hệ số bậc cao nhất là 1. Biết P(1)=0, P(3)=0, P(5)=0. Tính Q = P(-2) + 7P(6)",
+    "problem_type": "Đa thức - Tính giá trị đa thức",
+    "solution": "Ta có P(x) chia hết cho x-1, x-3, x-5 và bậc của P(x) là 4 nên P(x) có dạng: P(x) = (x-1)(x-3)(x-5)(x-a). Tính P(-2) + 7P(6) = (-3)(-5)(-7)(-2-a) + 7·5·3·1·(6-a) = 105(-2-a) + 105(6-a) = 840."
+  },
+  {
+    "problem": "Tìm đa thức f(x), biết f(x) chia cho x-2 dư 5, f(x) chia cho x-3 dư 7, chia cho (9x-2)(x-3) được thương là x^2-1 và đa thức dư bậc nhất đối với x.",
+    "problem_type": "Đa thức - Tìm đa thức và số dư phép chia",
+    "solution": "Gọi dư trong phép chia f(x) cho (x-2)(x-3) là ax+b. Ta có f(2) = 5 = 2a + b, f(3) = 7 = 3a + b. Giải hệ, a = 2, b = 1. Vậy phần dư là 2x + 1."
+  },
+  {
+    "problem": "Tìm f(x), biết f(x) chia cho x-1 và x-3 đều dư 2 và f(x) chia cho x^2-4x+3 được thương là x+1 và còn dư.",
+    "problem_type": "Đa thức - Tìm đa thức và phần dư",
+    "solution": "Gọi f(x) = (x^2-4x+3)(x+1) + ax + b. Biết f(1) = 2 và f(3) = 2. Thay vào, ta được hệ:\na + b = 2, 3a + b = 2 ⇒ a = 0, b = 2.\nVậy f(x) = (x^2-4x+3)(x+1) + 2."
+  },
+  {
+    "problem": "Tìm a, b sao cho f(x) = ax^2 + bx + 10x - 4 chia hết cho đa thức g(x) = x^2 + x - 2.",
+    "problem_type": "Đa thức - Điều kiện chia hết đa thức",
+    "solution": "Ta có f(x) chia hết cho g(x) ⇒ f(x) = g(x)·q(x). Tức là ax^2 + bx + 10x - 4 chia hết cho x^2 + x - 2. Xét hệ: a + b = -4, -2a + b = -2. Giải hệ: a = -4, b = 2."
+  },
+  {
+    "problem": "Tìm hệ số a, b sao cho x^4 - 3x^3 + ax^2 + bx + 4 chia cho x^2 - x - 2 được dư là 2x - 3.",
+    "problem_type": "Đa thức - Tìm hệ số dư",
+    "solution": "Ta có x^4 - 3x^3 + ax^2 + bx + 4 = (x^2-x-2)Q(x) + 2x - 3. Xét hệ: a - 2b = -3, -2a + b = -11. Giải hệ: a = -5, b = -1."
+  },
+  {
+    "problem": "Tìm đa thức f(x) biết rằng f(x) chia cho x+2 dư 10, f(x) chia cho x-2 dư 24, f(x) chia cho x^2-4 được thương là -5x và còn dư.",
+    "problem_type": "Đa thức - Tìm đa thức và số dư",
+    "solution": "Giả sử f(x) chia x^2-4 được thương là -5x và còn dư ax+b. Khi đó f(x) = (x^2-4)(-5x) + ax + b. Thay x=2, x=-2 vào ta được hệ: 2a + b = 10, -2a + b = 24. Giải hệ, a = 7, b = 17. Vậy đa thức dư là 7x + 17."
+  },
+  {
+    "problem": "Cho đa thức f(x) = x^{2021}, + x^{2020}, + ... + x^2 + ax + b và đa thức g(x) = x^2 - 1. Tìm a, b để đa thức f(x) chia hết cho đa thức g(x).",
+    "problem_type": "Đa thức - Điều kiện chia hết đa thức",
+    "solution": "Ta có f(x) chia hết cho g(x) ⇔ f(x) = g(x)·q(x). Thay x=1, x=-1 vào f(x): f(1) = 2020 + a + b = 0, f(-1) = 2 + a - b = 0. Giải hệ, a = -1010, b = -1010."
+  },
+  {
+    "problem": "Xác định các số a, b biết 2x^2 + ax + b chia cho x+1 dư -6; chia cho x-2 dư 21.",
+    "problem_type": "Đa thức - Tìm tham số",
+    "solution": "Ta có f(x) = 2x^2 + ax + b. f(-1) = 2 - a + b = -6, f(2) = 8 + 2a + b = 21. Giải hệ, a = 3, b = -1."
+  },
+  {
+    "problem": "Xác định các số a, b biết 2x^2 + ax + b chia cho x+1 dư -6, chia cho x-2 dư 21.",
+    "problem_type": "Đa thức - Tìm tham số",
+    "solution": "Ta có: 2x^2 + ax + b chia cho x+1 dư -6, tức là 2(-1)^2 + a(-1) + b = -6 ⇒ 2 - a + b = -6 ⇒ a - b = 8. Đồng thời, chia cho x-2 dư 21, tức là 2(2)^2 + a(2) + b = 21 ⇒ 8 + 2a + b = 21 ⇒ 2a + b = 13. Giải hệ hai phương trình này, ta được a = 7, b = -1."
+  },
+  {
+    "problem": "Cho đa thức F(x) = x^2 + ax^2 + bx + c (với a,b,c ∈ R). Biết đa thức F(x) chia cho đa thức x+1 dư -4, đa thức F(x) chia cho đa thức x-2 dư 5.",
+    "problem_type": "Đa thức - Điều kiện chia dư bậc nhất",
+    "solution": "Gọi thương của phép chia F(x) cho x-2 và x+1 là P(x), Q(x). Ta có F(x) = (x-2)P(x) + ax + b, F(x) = (x+1)Q(x) + a'x + b'. Thay x = 2 vào, ta được 2a + b = 5. Thay x = -1 vào, ta được -a + b = -4. Giải hệ, ta được a = 3, b = -1."
+  },
+  {
+    "problem": "Cho đa thức f(x) = ax^3 + bx^2 + cx + d. Tìm a, b, c, d biết rằng khi chia đa thức lần lượt cho các nhị thức (x-1), (x-2), (x-3) đều có số dư là 6 và tại x = -1 thì đa thức đó nhận giá trị bằng -18.",
+    "problem_type": "Đa thức - Tìm hệ số thỏa mãn điều kiện",
+    "solution": "Vì f(x) chia cho (x-1), (x-2), (x-3) đều dư 6, nên f(1) = f(2) = f(3) = 6. Thêm điều kiện f(-1) = -18. Ta có hệ:\n a + b + c + d = 6\n 8a + 4b + 2c + d = 6\n 27a + 9b + 3c + d = 6\n -a + b - c + d = -18\n Giải hệ, ta được (a, b, c, d) = (1, -6, 11, 0)."
+  },
+  {
+    "problem": "Tìm a, b sao cho f(x) = x^4 - x^3 y - x^3 y^2 + a x y^2 + b y^4; g(x) = x^2 - 2 x y + 3 y^2.",
+    "problem_type": "Đa thức - Tìm hệ số chia hết",
+    "solution": "Đặt phép chia f(x) = g(x)h(x) + dư. Để phép chia hết thì dư phải bằng 0: a = 7, b = -6."
+  },
+  {
+    "problem": "Với giá trị nào của a, b thì đa thức a x^4 + b x^3 + 1 chia hết cho (x-1)^2?",
+    "problem_type": "Đa thức - Điều kiện chia hết",
+    "solution": "Ta có a x^4 + b x^3 + 1 chia hết cho (x-1)^2 khi hệ: a + b + 1 = 0, 4a + 3b = 0. Giải hệ: a = 3, b = -4."
+  },
+  {
+    "problem": "Tìm các số a, b sao cho (3 x^5 - 3 x^4 y + 4 x^3 y + 3 x^2 y^2 - a b y^5 - b y^5)(3 x^2 - 2 x y^2 + y^3).",
+    "problem_type": "Đa thức - Tìm hệ số chia hết",
+    "solution": "Đặt phép chia, điều kiện để chia hết: - (a - 5) = 0, b + 2 = 0. Vậy a = 5, b = -2."
+  },
+  {
+    "problem": "Tìm các số a, b, c sao cho (4 x^4 + 8)(a x^2 + b x + c)",
+    "problem_type": "Đa thức - Tìm hệ số chia hết",
+    "solution": "Ta có 4 x^4 + 3^3 = (2 x^2 + 6 x + 9)(x^2 + 6 x + 9). Chia hết cho a x^2 + b x + c khi hệ:\n a = 2 b, b = 6 c, c = 9 h."
+  },
+  {
+    "problem": "Tìm các số nguyên a, b sao cho f(x) = x^4 - 4x^2 + ax + b; g(x) = x^2 - 3x + 4",
+    "problem_type": "Đa thức - Tìm hệ số nguyên thỏa mãn điều kiện",
+    "solution": "Ta có f(x) = g(x)(x^2-1) + (a-3)x + b + 4. So sánh hệ số, ta được a = 4, b = -4."
+  },
+  {
+    "problem": "Cho đa thức f(x) bậc 4, có hệ số bậc cao nhất bằng 1. Biết f(1)=f(2)=f(3)=0. Tính f(-2) + 10f(4).",
+    "problem_type": "Đa thức - Tính giá trị đa thức",
+    "solution": "Vì f(x) bậc 4, hệ số cao nhất bằng 1, và f(1)=f(2)=f(3)=0 nên f(x) có dạng: f(x) = (x+a)(x-1)(x-2)(x-3). Tính f(-2) = (-2+a)(-3)(-4)(-5) = (-2+a)(-60), f(4) = (4+a)(3)(2)(1) = (4+a)(6). Theo đề, f(-2) + 10f(4) = (-2+a)(-60) + 10(4+a)(6) = -60a + 120 + 240 + 60a = 360."
+  },
+  {
+    "problem": "Chứng minh rằng: A = 220^{1999}, + 19^{6920}, + 69^{2019}, : 102",
+    "problem_type": "Số dư chia hết - đồng dư",
+    "solution": "Xét từng số theo các mod phù hợp:\n- 220 ≡ 1 (mod 3), 19 ≡ 1 (mod 3), 69 ≡ 0 (mod 3) ⇒ A ≡ 1^{1999}, + 0 (mod 3).\n- 220 ≡ 1 (mod 17), 19 ≡ 2 (mod 17), 69 ≡ 1 (mod 17) ⇒ A ≡ 1^{1999}, + 2^{6920}, + 1^{2019}, (mod 17).\nTổng hợp lại, A chia hết cho 102 (vì 102 = 2 × 3 × 17)."
+  },
+  {
+    "problem": "Chứng minh rằng: A = (7^{7^7}, + 77):20 (có 100 chữ số 7)",
+    "problem_type": "Số dư chia hết - số lẻ, số chẵn",
+    "solution": "Ta có 20 = 4 × 5. Đặt B = 7^{7^{997.chuso7},}, ⇒ A lẻ.\nA = 7^8 + 77 ≡ (-1)^8 + 1 + 1 ≡ 1 + 1 + 1 ≡ 0 (mod 4).\nB = (-1) (mod 4), B = 4k + 3k (k ∈ N), 7^8 = 2^{14×3}, ≡ 8 (mod 5). Tổng hợp lại, A chia hết cho 20."
+  },
+  {
+    "problem": "Chứng minh rằng: a) 20^5 - 1 chia hết cho 11; b) 2^30 + 2^30 chia hết cho 30; c) 555^{22}, + 222^{555}, chia hết cho 7; d) 1234^{3}, - 1388 chia hết cho 2014.",
+    "problem_type": "Chứng minh chia hết - đồng dư",
+    "solution": "a) 2^5 = 32 ≡ -1 (mod 11) ⇒ 20^5 ≡ -1 (mod 11) ⇒ 20^5 - 1 ≡ 0 (mod 11).\nb) 2^6 ≡ 1 (mod 13) ⇒ 2^{30}, ≡ 1 (mod 13), 3^3 ≡ 1 (mod 13) ⇒ 3^{30}, ≡ 1 (mod 13) ⇒ 2^{30}, + 3^{30}, ≡ 2 (mod 13).\nc) 555 ≡ 2 (mod 7) ⇒ 555^{22}, ≡ 2^{22}, (mod 7), 222 ≡ -2 (mod 7) ⇒ 222^{555}, ≡ (-2)^{555}, ≡ -1 (mod 7) ⇒ Tổng ≡ 1 (mod 7).\nd) 1234^{3}, ≡ 778 (mod 2014), 1234^{3}, - 1388 = 778 - 1388 = -610 ≡ 1404 (mod 2014) ⇒ chia hết cho 2014."
+  },
+  {
+    "problem": "Chứng minh rằng: A = 10^{4}, + 10^{40}, + 10^{400}, + ... + 10^{10^40}, chia hết cho 7.",
+    "problem_type": "Sử dụng định lý Fermat nhỏ",
+    "solution": "Vì 7 là số nguyên tố nên theo định lý Fermat nhỏ: 10^6 ≡ 1 (mod 7). Mỗi số mũ chia hết cho 6: 10^{6k}, ≡ 1 (mod 7). Do đó, tổng A gồm các số mũ chia hết cho 6 nên A ≡ 0 (mod 7), tức là A chia hết cho 7."
+  },
+  {
+    "problem": "Chứng minh rằng: A = 1^{33}, + 2^{33}, + 3^{33}, + ... + 133^{33}, chia hết cho 11.",
+    "problem_type": "Sử dụng định lý Fermat nhỏ",
+    "solution": "Vì 11 là số nguyên tố, theo định lý Fermat nhỏ: a^{11}, ≡ a (mod 11) với mọi số nguyên a. Suy ra a^{33}, ≡ a (mod 11). Tổng A = 1 + 2 + ... + 133 = 886446 ≡ 0 (mod 11). Vậy A chia hết cho 11."
+  },
+  {
+    "problem": "Chứng minh rằng: A = (22^{22}, - 22); 3234",
+    "problem_type": "Chứng minh chia hết",
+    "solution": "Ta có 3234 = 3 × 22 × 7. Xét A = (22^{22}, - 22). Với mỗi modulo:\n- 22 ≡ 1 (mod 3) ⇒ 22^{22}, ≡ 1 (mod 3)\n- 22 ≡ 1 (mod 7) ⇒ 22^{22}, ≡ 1 (mod 7)\n- 22 ≡ 0 (mod 22) ⇒ 22^{22}, ≡ 0 (mod 22)\nSuy ra A chia hết cho 3, 22, 7, tức là A chia hết cho 3234."
+  },
+  {
+    "problem": "Chứng minh rằng A = 7.5^{n}, + 12.6^{n}, chia hết cho 19 với mọi số tự nhiên n.",
+    "problem_type": "Chứng minh chia hết - số nguyên",
+    "solution": "Ta có: A = 7.5^{n}, + 12.6^{n},. Lại có: 25 ≡ 6 (mod 19), 7.25^{n}, + 12.6^{n}, ≡ 7.5^{n}, + 12.6^{n}, (mod 19). Suy ra A chia hết cho 19 với mọi n ∈ N."
+  },
+  {
+    "problem": "Chứng minh rằng \\(A = 4^{2n+1}, + 3^{n^2},\\) chia hết cho 13, \\(\\forall n \\in \\mathbb{N},\\)",
+    "problem_type": "Chứng minh chia hết - đồng dư",
+    "solution": "Ta có: \\(4^2 \\equiv 3 \\mod 13\\), \\(3^2 \\equiv 9 \\mod 13\\). Suy ra: \\(4^{2n+1}, \\equiv 4 \\cdot 3^n \\mod 13\\), \\(3^{n^2},\\) giữ nguyên. Kết hợp lại, \\(A \\equiv 4 \\cdot 3^n + 3^{n^2}, \\mod 13\\). Do đó, \\(A\\) chia hết cho 13 với mọi \\(n\\)."
+  },
+  {
+    "problem": "Chứng minh rằng \\(a^5 \\equiv a \\mod 30\\) với mọi \\(a \\in \\mathbb{Z},\\)",
+    "problem_type": "Số nguyên - đồng dư",
+    "solution": "Ta có 30 = 2.3.5. Xét từng modulo: \\(a^5 \\equiv a \\mod 2\\), \\(a^5 \\equiv a \\mod 3\\), \\(a^5 \\equiv a \\mod 5\\). Do đó, \\(a^5 \\equiv a \\mod 30\\) với mọi a."
+  },
+  {
+    "problem": "Chứng minh rằng \\(A = 1^4 + 2^4 + 3^4 + 4^4 + 5^4 \\vdots n4 (n \\in \\mathbb{N},)\\)",
+    "problem_type": "Chứng minh chia hết - tổng luỹ thừa",
+    "solution": "Ta có tổng \\(1^4 + 2^4 + 3^4 + 4^4 + 5^4\\) luôn chia hết cho 5 khi n không chia hết cho 4."
+  },
+  {
+    "problem": "Chứng minh rằng: \\(A = (2^{n^3}, + 3^{n^2}, \\cdot 5^n); 17\\), \\(\\forall n \\in \\mathbb{N},\\)",
+    "problem_type": "Chứng minh chia hết - đồng dư",
+    "solution": "Ta có: \\(A = 32^8 + 9 \\cdot 3^5 = 15^8 + 9 \\cdot 15 = 17^5 = 0 \\mod 17\\). Do đó, A chia hết cho 17 với mọi n."
+  },
+  {
+    "problem": "Chứng minh rằng: \\(A = n^n - n^{n-1}, + n - 1 \\equiv 0 \\mod (n-1)^2\\), \\forall n \\in \\mathbb{N}, n > 1\\",
+    "problem_type": "Chứng minh chia hết - số nguyên",
+    "solution": "Ta có: \\(A = n^n - n^{n-1}, + n - 1 = n^{n},(n^{n-3}, + ... + n + 1) + (n+1)\\). Với n = 2 luôn đúng. Xét với n > 2, bằng phép phân tích và đồng dư, ta nhận thấy A chia hết cho (n-1)^2 với mọi n ≥ 2."
+  },
+  {
+    "problem": "Tìm GTNN của các biểu thức sau: a. A=\\frac{8x+12},{x^{2},+4},",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "Ta có A=\\frac{8x+12},{x^{2},+4},=\\frac{x^{2},+8x+16-x^{2},-4},{x^{2},+4},=-1+\\frac{(x+4)^{2},},{x^{2},+4},\\ge-1\\Rightarrow A_{min},=-1\\Leftrightarrow x=-4"
+  },
+  {
+    "problem": "Tìm GTNN của các biểu thức sau: b. B=\\frac{4x+2},{x^{2},+2},",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "Ta có B=\\frac{4x+2},{x^{2},+2},=\\frac{(x^{2},+4x+4)-(x^{2},+2)},{x^{2},+2},=\\frac{(x+2)^{2},},{x^{2},+2},-1\\ge-1\\Rightarrow B_{min},=-1\\Leftrightarrow x=-2"
+  },
+  {
+    "problem": "Tìm GTNN của các biểu thức sau: c. C=\\frac{(x+2)(x+8)},{x},(x>0)",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "Ta có C=\\frac{(x+2)(x+8)},{x},(x>0)=\\frac{x^{2},+10x+16},{x},=\\frac{(x-4)^{2},},{x},+18\\ge18\\Rightarrow C_{min},=18\\Leftrightarrow x=4."
+  },
+  {
+    "problem": "Tìm GTNN, GTLN của các biểu thức sau: a. A=\\frac{3-4x},{x^{2},+1},",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min A = -1 khi x=2. Max A=4 khi x=-1/2."
+  },
+  {
+    "problem": "Tìm GTNN, GTLN của các biểu thức sau: b. B=\\frac{2x+1},{x^{2},+2},",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min A = -1/2 khi x=-2. Max A=1 khi x=1."
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức A=\\frac{3(x+1)},{x^{3},+x^{2},+x+1},",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "Ta có A=\\frac{3(x+1)},{x^{3},+x^{2},+x+1},=\\frac{3},{x^{2},+1},\\le3\\Rightarrow A_{max},=3\\Leftrightarrow x=0."
+  },
+  {
+    "problem": "Tìm GTNN của các biểu thức sau D=\\frac{2010x+2680},{x^{2},+1},(x\\in R)",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "Ta có D=\\frac{2010x+2680},{x^{2},+1},(x\\in R)=\\frac{335(x+3)^{2},},{x^{2},+1},-335\\ge-335\\Leftrightarrow x=-3"
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức sau A=\\frac{x^{2},},{x^{4},+x^{2},+1},",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "Xét x\\ne0, đặt P=\\frac{1},{A},\\Rightarrow A_{max},\\Leftrightarrow P_{min},. Ta có P=\\frac{x^{4},+x^{2},+1},{x^{2},},=x^{2},+\\frac{1},{x^{2},},+1\\ge3\\Rightarrow P_{min},=3\\Leftrightarrow x=\\pm1"
+  },
+  {
+    "problem": "Tìm min hoặc max của: M=\\frac{27-12x},{x^{2},+9},",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max M = 4, Min M = -1."
+  },
+  {
+    "problem": "Tìm min hoặc max của: P=\\frac{8x+3},{4x^{2},+1},",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max P = 4, Min P = -1."
+  },
+  {
+    "problem": "Tìm GTNN của các biểu thức sau: a. A=\\frac{x^{2},-2x+3},{x^{2},},(x\\ne0)",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "A=\\frac{x^{2},-2x+3},{x^{2},},(x\\ne0)=\\frac{3(x^{2},-2x+3)},{3x^{2},},=\\frac{(x-3)^{2},},{3x^{2},},+\\frac{2},{3},\\ge\\frac{2},{3},\\Leftrightarrow x=3\\Rightarrow A_{min},=\\frac{2},{3},\\Leftrightarrow x=3"
+  },
+  {
+    "problem": "Tìm GTNN của các biểu thức sau: b. B=\\frac{x^{2},-x+1},{(x-1)^{2},},(x\\ne1)",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "B=\\frac{x^{2},-x+1},{(x-1)^{2},},(x\\ne1)=\\frac{4x^{2},-4x+4},{4(x-1)^{2},},=\\frac{x^{2},+2x+1},{4(x-1)^{2},},+\\frac{3x^{2},-6x+3},{4(x-1)^{2},},=\\frac{(x+1)^{2},},{4(x-1)^{2},},+\\frac{3},{4},\\ge\\frac{3},{4},\\Leftrightarrow x=-1"
+  },
+  {
+    "problem": "Tìm GTNN của các biểu thức sau: c. C=\\frac{x^{2},+2x+3},{x^{2},+2},",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "C=\\frac{2(x^{2},+2x+3)},{2(x^{2},+2)},=\\frac{x^{2},+4x+4},{2(x^{2},+2)},+\\frac{x^{2},+2},{2(x^{2},+2)},=\\frac{1},{2},+\\frac{(x+2)^{2},},{2(x^{2},+2)},\\ge\\frac{1},{2},\\Leftrightarrow x=-2"
+  },
+  {
+    "problem": "Tìm GTNN của các biểu thức sau: d. D=\\frac{x^{2},-2x+2016},{x^{2},},",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "D=\\frac{x^{2},-2x+2016},{x^{2},},=\\frac{2016x^{2},-2x.2016+2016},{2016x^{2},},=\\frac{(x-2016)^{2},},{x^{2},},+\\frac{2015},{2016},\\ge\\frac{2015},{2016},\\Leftrightarrow x=2016"
+  },
+  {
+    "problem": "Tìm GTLN của các biểu thức sau: a. A=\\frac{6x^{2},+2x+19},{3x^{2},+x+7},",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "A=\\frac{6x^{2},+2x+19},{3x^{2},+x+7},=\\frac{2(3x^{2},+x+7)+5},{3x^{2},+x+7},=2+\\frac{5},{3x^{2},+x+7},. Ta có $3x^{2},+x+7=3(x+\\frac{1},{6},)^{2},+\\frac{83},{12},\\ge\\frac{83},{12},\\Leftrightarrow x=\\frac{-1},{6},\\Rightarrow A_{max},=2+\\frac{5},{\\frac{83},{12},},=2\\frac{60},{83},\\Leftrightarrow x=\\frac{-1},{6},"
+  },
+  {
+    "problem": "Tìm GTLN của các biểu thức sau: b. B=\\frac{x^{2},+2x+3},{x^{2},+2},",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "B=\\frac{x^{2},+2x+3},{x^{2},+2},=\\frac{2x^{2},-x^{2},+2x+3},{x^{2},+2},=\\frac{2(x^{2},+2)-4-x^{2},+2x+3},{x^{2},+2},=2-\\frac{(x-1)^{2},},{x^{2},+2},\\le2\\Leftrightarrow x=1"
+  },
+  {
+    "problem": "Tìm GTLN, GTNN của các biểu thức sau: a. A=\\frac{3x^{2},+2x+3},{x^{2},+1},",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min A = 2 khi x=-1. Max A=4 khi x=1."
+  },
+  {
+    "problem": "Tìm GTLN, GTNN của các biểu thức sau: b. B=\\frac{x^{2},-2x-2},{x^{2},+x+1},",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min B=-2 khi x=0. Max B = 4 khi x=-2"
+  },
+  {
+    "problem": "Tìm GTLN của $A=\\frac{3x^{2},+6x+10},{x^{2},+2x+3},$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "A=3+\\frac{1},{x^{2},+2x+3},=3+\\frac{1},{(x+1)^{2},+2},\\Rightarrow A_{max},\\Leftrightarrow[(x+1)^{2},+2]_{min},\\Leftrightarrow(x+1)^{2},+2=2\\Leftrightarrow x=-1\\Rightarrow A_{max},=\\frac{7},{2},\\Leftrightarrow x=-1"
+  },
+  {
+    "problem": "Tìm min hoặc max của: $C=\\frac{2(x^{2},+x+1)},{x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max C=3 khi x=1. Min C=1 khi x=-1"
+  },
+  {
+    "problem": "Tìm min hoặc max của: $F=\\frac{2x-1},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max F = 1/2 khi x=2. Min F=-1 khi x=-1"
+  },
+  {
+    "problem": "Tìm min hoặc max của: $G=\\frac{6x-8},{x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max G=1 khi x=3. Min G=-9 khi x=-1/3."
+  },
+  {
+    "problem": "Tìm GTNN của biểu thức $B=\\frac{-x},{(x+2017)^{2},},(x>0)$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "$B_{min},=\\frac{-1},{8068},\\Leftrightarrow x=2017$"
+  },
+  {
+    "problem": "Tìm min hoặc max của $P=\\frac{x^{2},},{x^{4},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max P = 1/2. Min P không xác định vì biểu thức không thể nhỏ hơn -1/2."
+  },
+  {
+    "problem": "Tìm min $P=\\frac{2(2x+1)},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "Min P = -1 khi x=-2. Max P = 2 khi x=1."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $G=\\frac{x^{2},y+x^{2},(x^{2},-y)+1},{2x^{4},+x^{4},y^{2},+y^{2},+2},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Ta có: $G=\\frac{x^{4},+1},{(x^{4},+1)(y^{2},+2)},=\\frac{1},{y^{2},+2},$. G không có giá trị nhỏ nhất."
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức sau $A=\\frac{xy^{2},+y^{2},(y^{2},-x)+1},{x^{2},y^{4},+2y^{4},+x^{2},+2},(x,y\\in R)$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "$A_{max},=\\frac{1},{2},\\Leftrightarrow x=0;y\\in R$"
+  },
+  {
+    "problem": "Tìm min hoặc max của: $M=\\frac{4x+1},{x^{2},+3},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min M=-1/3. Max M=4/3."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $P=\\frac{12x+13},{x^{2},+2x+3},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min P=-4. Max P=9/2."
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức: $\\frac{x^{2},},{x^{4},+x^{2},+1},$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "GTLN đó đạt được khi x = 1 hoặc x = -1."
+  },
+  {
+    "problem": "Chứng minh rằng $\\frac{2n+1},{2n+3},$ là phân số tối giản với mọi $n\\in N$",
+    "problem_type": "Chứng minh phân số tối giản",
+    "solution": "Gọi $d=ƯCLN(2n+1, 2n+3)$. Ta có $2n+3 - (2n+1) = 2$. Suy ra $d$ là ước của 2. Do $2n+1$ là số lẻ nên $d$ không thể là 2. Vậy $d=1$. Phân số đã cho là tối giản."
+  },
+  {
+    "problem": "Chứng minh rằng $A=\\frac{x^{2},},{x^{4},+x^{2},+1},$ không có giá trị lớn nhất?",
+    "problem_type": "Chứng minh giá trị lớn nhất",
+    "solution": "Ta có $A=\\frac{x^{2},},{x^{4},+x^{2},+1},$. Xét $x \\ne 0$, đặt $P=\\frac{1},{A},=\\frac{x^{4},+x^{2},+1},{x^{2},},=x^{2},+\\frac{1},{x^{2},},+1$. Theo bất đẳng thức Cô-si, $x^{2},+\\frac{1},{x^{2},},\\ge 2$. Do đó $P\\ge3$. Khi $x=0$, A=0, nhưng khi $x\\ne0$, A>0, nên A không có giá trị lớn nhất."
+  },
+  {
+    "problem": "Tìm GTNN của biểu thức $P=\\frac{2(2x+1)},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "Ta có $P=\\frac{4x+2},{x^{2},+2},$. Áp dụng phương pháp nhẩm nghiệm, ta tìm được Min P=-1 khi $x=-2$ và Max P=2 khi $x=1$."
+  },
+  {
+    "problem": "Tìm min hoặc max của $G=\\frac{x^{2},y+x^{2},(x^{2},-y)+1},{2x^{4},+x^{4},y^{2},+y^{2},+2},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Ta có $G=\\frac{x^{4},+1},{(x^{4},+1)(y^{2},+2)},=\\frac{1},{y^{2},+2},$. Vì $y^2\\ge0$ nên $y^2+2\\ge2$. Do đó $G\\le\\frac{1},{2},$. Giá trị lớn nhất của G là $\\frac{1},{2},$ khi $y=0$ và $x$ là bất kỳ số thực nào."
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức $A=\\frac{xy^{2},+y^{2},(y^{2},-x)+1},{x^{2},y^{4},+2y^{4},+x^{2},+2},$ với $x,y \\in R$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "Ta có $A=\\frac{y^{4},+1},{(y^{4},+1)(x^{2},+2)},=\\frac{1},{x^{2},+2},$. Vì $x^{2},\\ge0$ nên $x^{2},+2\\ge2$. Do đó $A\\le\\frac{1},{2},$. GTLN của A là $\\frac{1},{2},$ khi $x=0$."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $M=\\frac{4x+1},{x^{2},+3},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Phân tích: $a=\\frac{4x+1},{x^{2},+3}, \\implies ax^2-4x+3a-1=0$. Có $\\Delta'=4-a(3a-1)=0 \\implies a=4/3, a=-1$. Do đó, Min M=-1 và Max M=4/3."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $P=\\frac{12x+13},{x^{2},+2x+3},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Phân tích: $a=\\frac{12x+13},{x^{2},+2x+3}, \\implies ax^2+2(a-6)x+3a-13=0$. Có $\\Delta'=(a-6)^2-a(3a-13)=0 \\implies a=-4, a=9/2$. Do đó, Min P=-4 và Max P=9/2."
+  },
+  {
+    "problem": "Chứng minh rằng phân số $\\frac{12n+1},{30n+2},$ là phân số tối giản với mọi $n\\in N$",
+    "problem_type": "Chứng minh phân số tối giản",
+    "solution": "Gọi $d=ƯCLN(12n+1, 30n+2)$. Ta có $5(12n+1)-2(30n+2)=60n+5-60n-4=1$. Suy ra $d$ là ước của 1. Vậy $d=1$. Phân số đã cho là tối giản."
+  },
+  {
+    "problem": "Rút gọn biểu thức: $A=\\frac{2x^{2},-16x+41},{x^{2},-8x+22},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "Ta có $A=\\frac{2(x^{2},-8x+22)-3},{x^{2},-8x+22},=2-\\frac{3},{x^{2},-8x+22},$. Mà $x^{2},-8x+22=(x-4)^2+6\\ge6$. Do đó, $A=2-\\frac{3},{(x-4)^2+6},\\le 2-\\frac{3},{6},=1.5$."
+  },
+  {
+    "problem": "Tìm GTNN, GTLN của biểu thức $A=\\frac{x^{2},+2x+3},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Ta có $A=1+\\frac{2x+1},{x^{2},+2},$. Min A=1/2 khi $x=-2$, Max A=2 khi $x=1$."
+  },
+  {
+    "problem": "Chứng minh rằng $\\frac{3n+4},{2n+3},$ là phân số tối giản với mọi $n\\in N$",
+    "problem_type": "Chứng minh phân số tối giản",
+    "solution": "Gọi $d=ƯCLN(3n+4, 2n+3)$. Ta có $2(3n+4) - 3(2n+3) = 6n+8-6n-9=-1$. Do đó $d=1$. Phân số đã cho là tối giản."
+  },
+  {
+    "problem": "Rút gọn biểu thức $A=\\frac{4x^4-5x^2+1},{x^4-10x^2+9},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "$A=\\frac{(x^2-1)(4x^2-1)},{ (x^2-1)(x^2-9)},=\\frac{(2x-1)(2x+1)},{(x-3)(x+3)},$"
+  },
+  {
+    "problem": "Cho $x^{2},-2x-3=0$, tìm GTNN của biểu thức $A=\\frac{x^{2},+2x+3},{x^{2},},$",
+    "problem_type": "Tìm GTNN, GTLN của phân thức",
+    "solution": "Từ $x^{2},-2x-3=0$ ta có $x=3$ hoặc $x=-1$. Thay vào $A=\\frac{x^{2},+2x+3},{x^{2},},$, ta có $A(3)=2$ và $A(-1)=2$. Min A = 2."
+  },
+  {
+    "problem": "Tìm GTNN, GTLN của $Q=\\frac{x^{2},+2x+3},{x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN của phân thức",
+    "solution": "Có $Q=1+\\frac{2x+2},{x^{2},+1},$. Min $Q=1/2$, Max $Q=2$."
+  },
+  {
+    "problem": "Rút gọn biểu thức $P=\\frac{2x^{2},-16x+41},{x^{2},-8x+22},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "Ta có $P=\\frac{2(x^{2},-8x+22)-3},{x^{2},-8x+22},=2-\\frac{3},{x^{2},-8x+22},$. Giá trị nhỏ nhất của mẫu là 6 khi $x=4$. Do đó, $P\\le2-\\frac{3},{6},=1.5$."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $M=\\frac{4x+1},{x^{2},+3},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min M=-1/3. Max M=4/3."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $P=\\frac{12x+13},{x^{2},+2x+3},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min P=-4. Max P=9/2."
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức: $\\frac{x^{2},},{x^{4},+x^{2},+1},$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "GTLN đó đạt được khi x = 1 hoặc x = -1."
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức: $A=\\frac{3(x+1)},{x^{3},+x^{2},+x+1},$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "GTLN đó đạt được khi x=0."
+  },
+  {
+    "problem": "Tìm GTNN, GTLN của $N=\\frac{x^{2},+x+1},{x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min N=1/2. Max N=3/2."
+  },
+  {
+    "problem": "Tìm GTNN, GTLN của $Q=\\frac{3x^{2},-6x+17},{x^{2},-2x+5},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Ta có $Q=3+\\frac{2},{x^{2},-2x+5},=3+\\frac{2},{(x-1)^{2},+4},$. Min Q=3. Max Q=3.5."
+  },
+  {
+    "problem": "Cho $x,y,z$ thỏa mãn: $x+y+z=0$ và $x^2+y^2+z^2=1$. Tính giá trị của biểu thức $P=x^{4},+y^{4},+z^{4},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $(x+y+z)^2 = x^2+y^2+z^2+2(xy+yz+zx) \\implies 0=1+2(xy+yz+zx) \\implies xy+yz+zx=-1/2$. Do đó $(xy+yz+zx)^2=1/4$. $x^2y^2+y^2z^2+z^2x^2+2xyz(x+y+z)=1/4$. Vì $x+y+z=0$ nên $x^2y^2+y^2z^2+z^2x^2=1/4$. Ta có $(x^2+y^2+z^2)^2=x^4+y^4+z^4+2(x^2y^2+y^2z^2+z^2x^2)$. Do đó $1^2=P+2(1/4) \\implies P=1-1/2=1/2$."
+  },
+  {
+    "problem": "Chứng minh rằng $8^7-5^{10},$ chia hết cho 59",
+    "problem_type": "Chứng minh chia hết",
+    "solution": "Ta có $8^7-5^{10},=(8^7-8^5)-(5^{10},-5^5)+8^5-5^5=8^5(8^2-1)-5^5(5^5-1)+(8^5-5^5)$. $8^2-1=63$, $5^5-1=3124$. Cần chứng minh $8^5-5^5$ chia hết cho 59."
+  },
+  {
+    "problem": "Rút gọn biểu thức: $A=\\frac{x^{2},y^{2},+x^{2},(y-1)+1},{x^{4},+x^{2},+1},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "$A=\\frac{x^{2},y^{2},+x^{2},y-x^{2},+1},{x^{4},+x^{2},+1},$."
+  },
+  {
+    "problem": "Chứng minh rằng biểu thức $A=\\frac{a^{2},},{a^{4},+a^{2},+1},$ không có giá trị lớn nhất.",
+    "problem_type": "Chứng minh giá trị lớn nhất",
+    "solution": "Biểu thức này có giá trị lớn nhất là 1/2."
+  },
+  {
+    "problem": "Tìm GTNN của $B=\\frac{-x},{(x+2017)^{2},},(x>0)$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "Giá trị nhỏ nhất là $-\\frac{1},{8068},$ khi $x=2017$."
+  },
+  {
+    "problem": "Tìm min hoặc max của $G=\\frac{6x-8},{x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max G=1 khi x=3. Min G=-9 khi x=-1/3."
+  },
+  {
+    "problem": "Cho $x+1/x=3$. Tính giá trị của $A=x^2+1/x^2$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $(x+1/x)^2=x^2+2+1/x^2$. Do đó $3^2=A+2 \\implies 9=A+2 \\implies A=7$."
+  },
+  {
+    "problem": "Tìm min hoặc max của $F=\\frac{2x-1},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max F=1/2 khi x=2. Min F=-1 khi x=-1."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $C=\\frac{2(x^{2},+x+1)},{x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max C=3 khi x=1. Min C=1 khi x=-1."
+  },
+  {
+    "problem": "Tìm GTNN của biểu thức: $A=\\frac{x^{2},-2x+3},{x^{2},},(x\\ne0)$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "$A_{min},=\\frac{2},{3},\\Leftrightarrow x=3$"
+  },
+  {
+    "problem": "Tìm GTNN của biểu thức: $B=\\frac{x^{2},-x+1},{(x-1)^{2},},(x\\ne1)$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "$B_{min},=\\frac{3},{4},\\Leftrightarrow x=-1$"
+  },
+  {
+    "problem": "Tìm GTNN của biểu thức: $C=\\frac{x^{2},+2x+3},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "$C_{min},=\\frac{1},{2},\\Leftrightarrow x=-2$"
+  },
+  {
+    "problem": "Tìm GTNN của biểu thức: $D=\\frac{x^{2},-2x+2016},{x^{2},},$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "$D_{min},=\\frac{2015},{2016},\\Leftrightarrow x=2016$"
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức: $A=\\frac{6x^{2},+2x+19},{3x^{2},+x+7},$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "$A_{max},=2\\frac{60},{83},\\Leftrightarrow x=-\\frac{1},{6},$"
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức: $B=\\frac{x^{2},+2x+3},{x^{2},+2},$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "$B_{max},=2\\Leftrightarrow x=1$"
+  },
+  {
+    "problem": "Tìm GTLN, GTNN của biểu thức: $A=\\frac{3x^{2},+2x+3},{x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "$A_{min},=2\\Leftrightarrow x=-1$. $A_{max},=4\\Leftrightarrow x=1$"
+  },
+  {
+    "problem": "Tìm GTLN, GTNN của biểu thức: $B=\\frac{x^{2},-2x-2},{x^{2},+x+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Giá trị nhỏ nhất là -2 khi x=0. Giá trị lớn nhất là 14 khi x=-2."
+  },
+  {
+    "problem": "Tìm GTLN của $A=\\frac{3x^{2},+6x+10},{x^{2},+2x+3},$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "$A_{max},=\\frac{7},{2},\\Leftrightarrow x=-1$"
+  },
+  {
+    "problem": "Tìm GTNN, GTLN của biểu thức: $M=\\frac{27-12x},{x^{2},+9},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min M=-1. Max M=4."
+  },
+  {
+    "problem": "Tìm GTNN, GTLN của biểu thức: $P=\\frac{8x+3},{4x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min P=-1. Max P=4."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $D=\\frac{2x+1},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min D=-1/2. Max D=1."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $F=\\frac{2x-1},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min F=-1. Max F=1/2."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $G=\\frac{6x-8},{x^{2},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Min G=-9. Max G=1."
+  },
+  {
+    "problem": "Tìm GTNN của biểu thức $B=\\frac{-x},{(x+2017)^{2},},(x>0)$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "$B_{min},=\\frac{-1},{8068},\\Leftrightarrow x=2017$"
+  },
+  {
+    "problem": "Tìm min hoặc max của $P=\\frac{x^{2},},{x^{4},+1},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "Max P=1/2. P không có GTNN."
+  },
+  {
+    "problem": "Tìm min $P=\\frac{2(2x+1)},{x^{2},+2},$",
+    "problem_type": "Tìm GTNN (giá trị nhỏ nhất) của phân thức",
+    "solution": "Min P=-1. Max P=2."
+  },
+  {
+    "problem": "Tìm min hoặc max của: $G=\\frac{x^{2},y+x^{2},(x^{2},-y)+1},{2x^{4},+x^{4},y^{2},+y^{2},+2},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "GTLN của G là 1/2 khi y=0."
+  },
+  {
+    "problem": "Tìm GTLN của biểu thức sau $A=\\frac{xy^{2},+y^{2},(y^{2},-x)+1},{x^{2},y^{4},+2y^{4},+x^{2},+2},(x,y\\in R)$",
+    "problem_type": "Tìm GTLN (giá trị lớn nhất) của phân thức",
+    "solution": "$A_{max},=\\frac{1},{2},\\Leftrightarrow x=0;y\\in R$"
+  },
+  {
+    "problem": "Tìm min hoặc max của: $R=\\frac{2x^{2},-16x+41},{x^{2},-8x+22},$",
+    "problem_type": "Tìm GTNN, GTLN (giá trị nhỏ nhất, giá trị lớn nhất) của phân thức",
+    "solution": "empty"
+  },
+  {
+    "problem": "Cho $abc=2$. Rút gọn $A=\\frac{a},{ab+a+2},+\\frac{b},{bc+b+1},+\\frac{2c},{ac+2c+2},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "$A=\\frac{a},{ab+a+2},+\\frac{b},{bc+b+1},+\\frac{2c},{ac+2c+abc},=\\frac{a},{ab+a+2},+\\frac{2},{ab+a+2},+\\frac{ab},{abc+ab+a},(nhanvoi:a) = \\frac{a+2+ab},{a+2+ab},=1$"
+  },
+  {
+    "problem": "Cho $a+b+c=0$, rút gọn $A=\\frac{a^{2},},{a^{2},-b^{2},-c^{2},},+\\frac{b^{2},},{b^{2},-c^{2},-a^{2},},+\\frac{c^{2},},{c^{2},-b^{2},-a^{2},},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "Từ $a+b+c=0\\Rightarrow a^{2},-b^{2},-c^{2},=2bc$, $b^{2},-a^{2},-c^{2},=2ac$, $c^{2},-a^{2},-b^{2},=2ab$. Biểu thức trở thành $A=\\frac{a^{2},},{2bc},+\\frac{b^{2},},{2ac},+\\frac{c^{2},},{2ab},=\\frac{a^{3},+b^{3},+c^{3},},{2abc},$. Vì $a+b+c=0\\Rightarrow a^{3},+b^{3},+c^{3},=3abc$. Do đó $A=\\frac{3abc},{2abc},=\\frac{3},{2},$."
+  },
+  {
+    "problem": "Cho ba số a,b,c khác 0 và thỏa mãn $a+b+c=0$. Tính $A=\\frac{a^{2},+bc},{a^{2},-b^{2},-c^{2},},+\\frac{b^{2},+ac},{b^{2},-c^{2},-a^{2},},+\\frac{c^{2},+ab},{c^{2},-a^{2},-b^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Tương tự bài trên, $a^{2},-b^{2},-c^{2},=2bc$, $b^{2},-c^{2},-a^{2},=2ac$, $c^{2},-a^{2},-b^{2},=2ab$. Biểu thức trở thành $A=\\frac{a^{2},+bc},{2bc},+\\frac{b^{2},+ca},{2ac},+\\frac{c^{2},+ab},{2ab},=\\frac{a^{2},},{2bc},+\\frac{b^{2},},{2ac},+\\frac{c^{2},},{2ab},+\\frac{3},{2},$. Vì $a+b+c=0\\Rightarrow a^{3},+b^{3},+c^{3},=3abc$. Do đó $A=\\frac{3abc},{2abc},+\\frac{3},{2},=3$."
+  },
+  {
+    "problem": "Cho ba số a,b,c khác 0 và thỏa mãn $a+b+c=0.$ Tính $A=\\frac{1},{a^{2},+b^{2},-c^{2},},+\\frac{1},{b^{2},+c^{2},-a^{2},},+\\frac{1},{c^{2},+a^{2},-b^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $a+b+c=0\\Rightarrow a+b=-c\\Rightarrow(a+b)^{2},=c^{2},\\Rightarrow a^{2},+b^{2},-c^{2},=-2ab$. Tương tự $b^{2},+c^{2},-a^{2},=-2bc$ và $c^{2},+a^{2},-b^{2},=-2ac$. Biểu thức trở thành $A=\\frac{1},{-2ab},+\\frac{1},{-2bc},+\\frac{1},{-2ac},=\\frac{-(c+a+b)},{2abc},=0$."
+  },
+  {
+    "problem": "Cho x, y, z đôi một khác nhau và $\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},=0.$ Tính $A=\\frac{yz},{x^{2},+2yz},+\\frac{xz},{y^{2},+2xz},+\\frac{xy},{z^{2},+2xy},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},=0\\Rightarrow xy+yz+zx=0$. Ta có $x^{2},+2yz=x^{2},+yz+(-xy-xz)=(x-y)(x-z)$. Tương tự $y^{2},+2xz=(y-x)(y-z)$ và $z^{2},+2xy=(z-x)(z-y)$. Biểu thức trở thành $A=\\frac{yz},{(x-y)(x-z)},+\\frac{xz},{(y-x)(y-z)},+\\frac{xy},{(z-x)(z-y)},=1$."
+  },
+  {
+    "problem": "Cho ba số a,b,c từng đôi một khác nhau và thỏa mãn: $(a+b+c)^{2},=a^{2},+b^{2},+c^{2},.$ Rút gọn biểu thức $C=\\frac{a^{2},},{a^{2},+2bc},+\\frac{b^{2},},{b^{2},+2ac},+\\frac{c^{2},},{c^{2},+2ab},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "Từ $(a+b+c)^{2},=a^{2},+b^{2},+c^{2},\\Rightarrow ab+bc+ca=0$. Ta có $a^{2},+2bc=a^{2},+2bc-(ab+bc+ca)=(a-b)(a-c)$. Tương tự $b^{2},+2ac=(b-a)(b-c)$ và $c^{2},+2ab=(c-a)(c-b)$. Biểu thức trở thành $C=\\frac{a^{2},},{(a-b)(a-c)},+\\frac{b^{2},},{(b-a)(b-c)},+\\frac{c^{2},},{(c-a)(c-b)},=1$."
+  },
+  {
+    "problem": "Biết $a^{3},+b^{3},+c^{3},=3abc$ và $a+b+c\\ne0$. Tính $A=\\frac{a^{2},+b^{2},+c^{2},},{(a+b+c)^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $a^{3},+b^{3},+c^{3},-3abc=(a+b+c)(a^{2},+b^{2},+c^{2},-ab-bc-ca)=0$. Vì $a+b+c\\ne0$ nên $a^{2},+b^{2},+c^{2},-ab-bc-ca=0\\Rightarrow(a-b)^{2},+(b-c)^{2},+(c-a)^{2},=0\\Rightarrow a=b=c$. Biểu thức trở thành $A=\\frac{3a^{2},},{(3a)^{2},},=\\frac{1},{3},$."
+  },
+  {
+    "problem": "Tính $A=\\frac{bc(y-z)^{2},+ac(z-x)^{2},+ab(x-y)^{2},},{ax^{2},+by^{2},+cz^{2},},$ biết $\\begin{cases},ax+by+cz=0\\\\ a+b+c=25\\end{cases},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Biểu thức tử số có thể rút gọn thành $M=(a+b+c)(ax^{2},+by^{2},+cz^{2},)- (ax+by+cz)^{2},$. Vì $ax+by+cz=0$ nên $M=(a+b+c)(ax^{2},+by^{2},+cz^{2},)$. Do đó $A = a+b+c=25$."
+  },
+  {
+    "problem": "Cho $x^{2},-4x+1=0$. Tính $A=x^{5},+\\frac{1},{x^{5},},$ và $B=x^{7},+\\frac{1},{x^{7},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x^{2},-4x+1=0\\Rightarrow x+\\frac{1},{x},=4$. Từ đó tính được $x^{2},+\\frac{1},{x^{2},},=14$ và $x^{3},+\\frac{1},{x^{3},},=52$. Vì $(x^{2},+\\frac{1},{x^{2},},)(x^{3},+\\frac{1},{x^{3},},)=x^{5},+\\frac{1},{x^{5},},+x+\\frac{1},{x},$, ta có $14\\cdot52=A+4\\Rightarrow A=724$."
+  },
+  {
+    "problem": "Cho $\\frac{x},{x^{2},-x+1},=2008$. Tính $M=\\frac{x^{2},},{x^{4},+x^{2},+1},$ và $N=\\frac{x^{2},},{x^{4},-x^{2},+1},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết suy ra $x\\ne0$ và $x^{2},-x+1=\\frac{x},{2008},$. Ta có $x^{4},+x^{2},+1=(x^{2},-x+1)(x^{2},+x+1)$ và $x^{4},-x^{2},+1=x^{2},(x^{2},+\\frac{1},{x^{2},},-1)$. Giá trị $M = \\frac{2008^{2},},{4017},$ và $N=\\frac{M},{1-2M},$."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $A=(\\frac{a-b},{c},+\\frac{b-c},{a},+\\frac{c-a},{b},)(\\frac{c},{a-b},+\\frac{a},{b-c},+\\frac{b},{a-c},)$ biết $a+b+c=0$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Đặt $M=\\frac{a-b},{c},+\\frac{b-c},{a},+\\frac{c-a},{b},$. Ta có $M\\cdot\\frac{c},{a-b},=1+\\frac{c(c-a-b)},{ab},=1+\\frac{2c^{2},},{ab},$. Tương tự, ta tính được các thành phần còn lại. Biểu thức $A=3+2(\\frac{c^{2},},{ab},+\\frac{a^{2},},{bc},+\\frac{b^{2},},{ac},)=3+2\\frac{a^{3},+b^{3},+c^{3},},{abc},$. Vì $a+b+c=0\\Rightarrow a^{3},+b^{3},+c^{3},=3abc$. Vậy $A=3+2\\cdot3=9$."
+  },
+  {
+    "problem": "Tính giá trị biểu thức $P = \\frac{x+2xy+1},{x+xy+xz+1}, + \\frac{y+2yz+1},{y+yz+yx+1}, + \\frac{z+2zx+1},{z+zx+zy+1},$ biết $xyz=1$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Biểu thức P có thể rút gọn thành $P=\\frac{x+2xy+1},{x+xy+xz+1}, + \\frac{y+2yz+1},{y+yz+xy+1}, + \\frac{z+2zx+1},{z+zx+xy+1},$. Bằng cách nhân tử số và mẫu số với các biến thích hợp, ta có $P=\\frac{y+1},{y+1},+\\frac{1+z},{1+z},+\\frac{1+x},{x+1},=3$."
+  },
+  {
+    "problem": "Cho $a^{3},+b^{3},+c^{3},=3abc,(a,b,c\\ne0)$. Tính $P=(1+\\frac{a},{b},)(1+\\frac{b},{c},)(1+\\frac{c},{a},)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Có hai trường hợp: TH1: $a+b+c=0\\Rightarrow P=\\frac{a+b},{b},\\cdot\\frac{b+c},{c},\\cdot\\frac{a+c},{a},=\\frac{-c},{b},\\cdot\\frac{-a},{c},\\cdot\\frac{-b},{a},=-1$. TH2: $a=b=c\\Rightarrow P=(1+1)(1+1)(1+1)=8$."
+  },
+  {
+    "problem": "Cho $a^{3},b^{3},+b^{3},c^{3},+c^{3},a^{3},=3a^{2},b^{2},c^{2},$. Tính $A=(1+\\frac{a},{b},)(1+\\frac{b},{c},)(1+\\frac{c},{a},)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Đặt $ab=x, bc=y, ca=z$. Ta có $x^{3},+y^{3},+z^{3},=3xyz$. Có hai trường hợp: $x+y+z=0\\Rightarrow A=-1$ hoặc $x=y=z\\Rightarrow a=b=c\\Rightarrow A=8$."
+  },
+  {
+    "problem": "Cho x, y, $z\\ne0$, thỏa mãn: $x+y+z=xyz$ và $\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},=\\sqrt{3},$. Tính $A=\\frac{1},{x^{2},},+\\frac{1},{y^{2},},+\\frac{1},{z^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},=\\sqrt{3},\\Rightarrow (\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},)^{2},=3\\Rightarrow \\frac{1},{x^{2},},+\\frac{1},{y^{2},},+\\frac{1},{z^{2},},+2(\\frac{1},{xy},+\\frac{1},{yz},+\\frac{1},{zx},)=3\\Rightarrow A+2(\\frac{x+y+z},{xyz},)=3$. Vì $x+y+z=xyz$ nên $A+2=3\\Rightarrow A=1$."
+  },
+  {
+    "problem": "Cho a,b,c thỏa mãn: $a+b+c=0,ab+bc+ca=0$. Tính $A=(a-1)^{2015},+b^{2014},+(c+1)^{2013},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $a+b+c=0\\Rightarrow (a+b+c)^{2},=0\\Rightarrow a^{2},+b^{2},+c^{2},+2(ab+bc+ca)=0$. Vì $ab+bc+ca=0$ nên $a^{2},+b^{2},+c^{2},=0\\Rightarrow a=b=c=0$. Thay vào biểu thức A, ta có $A=(-1)^{2015},+0^{2014},+(1)^{2013},= -1+0+1=0$."
+  },
+  {
+    "problem": "Cho x, y, z là ba số thỏa mãn $xyz=1$ và $x+y+z=\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},$. Tính $P=(x^{19},-1)(y^{5},-1)(z^{1890},-1)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},=\\frac{xy+yz+zx},{xyz},=xy+yz+zx$ (vì $xyz=1$). Do đó $x+y+z=xy+yz+zx\\Rightarrow(x-1)(y-1)(z-1)=xyz-(xy+yz+zx)+(x+y+z)-1=1-(x+y+z)+(x+y+z)-1=0$. Suy ra một trong các số x, y, z phải bằng 1. Do đó biểu thức P = 0."
+  },
+  {
+    "problem": "Cho $x^{2},+y^{2},+z^{2},+\\frac{1},{x^{2},},+\\frac{1},{y^{2},},+\\frac{1},{z^{2},},=6$. Tính $A=x^{2012},+y^{2013},+z^{2014},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết $\\Rightarrow(x^{2},-2+\\frac{1},{x^{2},},)+(y^{2},-2+\\frac{1},{y^{2},},)+(z^{2},-2+\\frac{1},{z^{2},},)=0\\Rightarrow(x-\\frac{1},{x},)^{2},+(y-\\frac{1},{y},)^{2},+(z-\\frac{1},{z},)^{2},=0$. Do đó $x=1$ hoặc $x=-1$, $y=1$ hoặc $y=-1$, $z=1$ hoặc $z=-1$. Khi đó A có thể bằng 3 hoặc 1."
+  },
+  {
+    "problem": "Cho các số thực dương thỏa mãn $a^{100},+b^{100},=a^{101},+b^{101},=a^{102},+b^{102},$. Tính $P=a^{2015},+b^{2015},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $a^{100},(a-1)+b^{100},(b-1)=0$ và $a^{101},(a-1)+b^{101},(b-1)=0$. Trừ hai phương trình ta được $a^{100},(a-1)^{2},+b^{100},(b-1)^{2},=0$. Vì a,b là số thực dương nên $(a-1)^{2},=0$ và $(b-1)^{2},=0$. Do đó $a=1, b=1$. Khi đó $P=1^{2015},+1^{2015},=2$."
+  },
+  {
+    "problem": "Cho a,b,c đôi 1 khác nhau, thỏa mãn $ab+bc+ca=1$. Tính $B=\\frac{(a^{2},+2bc-1)(b^{2},+2ca-1)(c^{2},+2ab-1)},{(a-b)^{2},(b-c)^{2},(c-a)^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $a^{2},+2bc-1=a^{2},+2bc-(ab+bc+ca)=a^{2},+bc-ab-ac=a(a-b)-c(a-b)=(a-b)(a-c)$. Tương tự $b^{2},+2ca-1=(b-a)(b-c)$ và $c^{2},+2ab-1=(c-a)(c-b)$. Thay vào biểu thức B, ta được $B=\\frac{(a-b)(a-c)(b-a)(b-c)(c-a)(c-b)},{(a-b)^{2},(b-c)^{2},(c-a)^{2},},=\\frac{-(a-b)^{2},(b-c)^{2},(c-a)^{2},},{(a-b)^{2},(b-c)^{2},(c-a)^{2},},=-1$."
+  },
+  {
+    "problem": "Cho $x^{2},+\\frac{1},{x^{2},},=2$ và $x>0$. Tính $A=\\frac{(x+\\frac{1},{x},)^{6},-(x^{8},+\\frac{1},{x^{8},},)-2},{(x+\\frac{1},{x},)^{3},+(x^{2},+\\frac{1},{x^{3},},)},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x^{2},+\\frac{1},{x^{2},},=2\\Rightarrow (x+\\frac{1},{x},)^{2},=x^{2},+\\frac{1},{x^{2},},+2=4\\Rightarrow x+\\frac{1},{x},=2$ (vì x>0). Tương tự, ta có $x^{3},+\\frac{1},{x^{3},},=2$ và $x^{6},+\\frac{1},{x^{6},},=2$."
+  },
+  {
+    "problem": "Cho x, y, z là các số thực dương thỏa mãn $2x^{3},+\\frac{1},{4},y^{3},-xyz=-\\frac{2},{27},z^{3},$. Tính giá trị của biểu thức: $N=[1-\\frac{6x+3y-2z},{6x-3y+2z},]^{2018},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Biến đổi giả thiết ta được $(6x)^{3},+(3y)^{3},+(2z)^{3},=108xyz = 3(6x)(3y)(2z)$. Áp dụng hằng đẳng thức $a^3+b^3+c^3=3abc\\Rightarrow a+b+c=0$ hoặc $a=b=c$. Vì x,y,z dương nên $6x=3y=2z$. Thay vào biểu thức N, ta được $N=[1-\\frac{2z+2z-2z},{2z-2z+2z},]^{2018}, = [1-1]^{2018},=0$."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $A=a^{2},(a+1)-b^{2},(b-1)-11ab+2015$ biết $a-b=3$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Biến đổi biểu thức ta được $A=a^{3},-b^{3},+a^{2},+b^{2},-11ab+2015=(a-b)(a^{2},+ab+b^{2},)+(a^{2},+b^{2},-11ab)+2015=3(a^{2},+ab+b^{2},)+(a^{2},+b^{2},-11ab)+2015=4(a^{2},-2ab+b^{2},)+2015=4(a-b)^{2},+2015$. Thay $a-b=3$ vào ta được $A=4(3)^{2},+2015=36+2015=2051$."
+  },
+  {
+    "problem": "Giả sử x, y là hai số thực phân biệt thỏa mãn $\\frac{1},{x^{2},+1},+\\frac{1},{y^{2},+1},=\\frac{2},{xy+1},.$ Tính giá trị của biểu thức $P=\\frac{1},{x^{2},+1},+\\frac{1},{y^{2},+1},+\\frac{2},{xy+1},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết suy ra $(x-y)^{2},(xy-1)=0$. Vì $x\\ne y$ nên $xy=1$. Biểu thức $P=\\frac{1},{x^{2},+1},+\\frac{1},{y^{2},+1},+\\frac{2},{xy+1},=\\frac{1},{x^{2},+1},+\\frac{1},{(\\frac{1},{x},)^{2},+1},+\\frac{2},{1+1},=\\frac{1},{x^{2},+1},+\\frac{x^{2},},{1+x^{2},},+1=\\frac{x^{2},+1},{x^{2},+1},+1=2$."
+  },
+  {
+    "problem": "Cho $f(x)=\\frac{x^{3},},{1-3x+3x^{2},},.$ Tính giá trị của biểu thức $A=f(\\frac{1},{2012},)+f(\\frac{2},{2012},)+...+f(\\frac{2010},{2012},)+f(\\frac{2011},{2012},)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $f(x)=\\frac{x^{3},},{x^{3},+(1-x)^{3},},$. Nếu $x+y=1\\Rightarrow f(x)+f(y)=1$. Áp dụng tính chất này ta có $A=[f(\\frac{1},{2012},)+f(\\frac{2011},{2012},)]+[f(\\frac{2},{2012},)+f(\\frac{2010},{2012},)]+...+[f(\\frac{1005},{2012},)+f(\\frac{1007},{2012},)]+f(\\frac{1006},{2012},)$. Có 1005 cặp có tổng bằng 1. Do đó $A=1005+f(\\frac{1006},{2012},)=1005+f(\\frac{1},{2},)=1005+\\frac{(\\frac{1},{2},)^{3},},{1-3(\\frac{1},{2},)+3(\\frac{1},{2},)^{2},},=1005.5$."
+  },
+  {
+    "problem": "Cho x, y, z là các số thực khác 0 thỏa mãn $2017(xy+yz+zx)=0$. Tính giá trị của biểu thức $M=\\frac{yz},{x^{2},},+\\frac{zx},{y^{2},},+\\frac{xy},{z^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết $2017(xy+yz+zx)=0\\Rightarrow xy+yz+zx=0$. Áp dụng tính chất nếu $a+b+c=0\\Rightarrow a^{3},+b^{3},+c^{3},=3abc$. Đặt $a=\\frac{yz},{x^{2},}, b=\\frac{zx},{y^{2},}, c=\\frac{xy},{z^{2},},$."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $B=x^{5},-3x^{4},-3x^{3},+6x^{2},-20x+2018$ Biết $x+\\sqrt{3},=2$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết $x+\\sqrt{3},=2\\Rightarrow x-2=\\sqrt{3},\\Rightarrow(x-2)^{2},=3\\Rightarrow x^{2},-4x+4=3\\Rightarrow x^{2},-4x+1=0$. Ta có $x^{2},=4x-1$. Biểu thức $B$ có thể được rút gọn bằng cách thay $x^{2},$."
+  },
+  {
+    "problem": "Cho a và b là các số thực thỏa mãn $0<a<b$ và $a^{3},-2a^{2},b+2ab^{2},-b^{3},=0$. Tính giá trị của biểu thức $B=\\frac{a^{4},-b^{4},},{b^{4},-a^{4},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết $a^{3},-2a^{2},b+2ab^{2},-b^{3},=0$. Ta có $B=\\frac{-(b^{4},-a^{4},)},{b^{4},-a^{4},},=-1$."
+  },
+  {
+    "problem": "Cho các số thực x, y, z thỏa mãn $xy+yz+zx=0$ và $xyz \\ne 0$. Chứng minh rằng: $\\frac{1},{x^{2},+2yz},+\\frac{1},{y^{2},+2zx},+\\frac{1},{z^{2},+2xy},=0$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Ta có $xy+yz+zx=0\\Rightarrow 2yz=-2xy-2zx$. Từ đó $x^{2},+2yz=x^{2},-2xy-2zx$. Tương tự với các mẫu số còn lại."
+  },
+  {
+    "problem": "Cho $f(x)=\\frac{x^{3},},{1-3x+3x^{2},},.$ Tính giá trị của biểu thức $A=f(\\frac{1},{2012},)+f(\\frac{2},{2012},)+...+f(\\frac{2010},{2012},)+f(\\frac{2011},{2012},)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Kết quả cuối cùng là $A=1005.5$."
+  },
+  {
+    "problem": "Cho $a^{2017},+b^{2017},=a^{2018},+b^{2018},=a^{2019},+b^{2019},$. Tính $P=a^{2020},+b^{2020},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $a^{2017},(a-1)+b^{2017},(b-1)=0$ và $a^{2018},(a-1)+b^{2018},(b-1)=0$. Trừ hai phương trình này, ta có $a^{2017},(a-1)^2+b^{2017},(b-1)^2=0$. Vì $a, b$ là số thực dương nên $a=1, b=1$. Khi đó $P=1^{2020},+1^{2020},=2$."
+  },
+  {
+    "problem": "Cho các số thực $x, y, z$ thỏa mãn $xy+yz+zx=0$. Chứng minh rằng: $\\frac{1},{x^{2},+2yz},+\\frac{1},{y^{2},+2zx},+\\frac{1},{z^{2},+2xy},=0$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Từ $xy+yz+zx=0$, ta có $yz=-xy-zx$. Biến đổi mẫu thức đầu tiên: $x^2+2yz=x^2+yz+yz=x^2-xy-zx+yz=(x-z)(x-y)$. Tương tự với các mẫu thức còn lại, ta sẽ có tổng bằng 0."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $A=a^{2},(a+1)-b^{2},(b-1)-11ab+2015$ biết $a-b=3$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Biến đổi biểu thức A: $A=a^3+a^2-b^3+b^2-11ab+2015=(a^3-b^3)+(a^2+b^2)-11ab+2015$. Thay $a^3-b^3=(a-b)(a^2+ab+b^2)$ và $a^2+b^2=(a-b)^2+2ab$ vào, ta được $A=3(a^2+ab+b^2)+(a-b)^2+2ab-11ab+2015=3(a^2+ab+b^2)+(a-b)^2-9ab+2015$. Tiếp tục biến đổi: $A=3(a-b)^2+9ab+3(a-b)^2+2ab-11ab+2015 = 4(a-b)^2+2015$. Với $a-b=3$, ta có $A=4(3)^2+2015=36+2015=2051$."
+  },
+  {
+    "problem": "Cho x, y, z là các số thực dương thỏa mãn $2x^{3},+\\frac{1},{4},y^{3},-xyz=-\\frac{2},{27},z^{3},$. Tính giá trị của biểu thức: $N=[1-\\frac{6x+3y-2z},{6x-3y+2z},]^{2018},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Biến đổi giả thiết: $2x^3+\\frac{1},{4},y^3+\\frac{2},{27},z^3-xyz=0 \\Leftrightarrow 54x^3+\\frac{27},{2},y^3+2z^3-27xyz=0$. Điều này tương đương với $(6x)^3+(3y)^3+(-2z)^3=3(6x)(3y)(-2z)$. Theo hằng đẳng thức $a^3+b^3+c^3=3abc$, ta có $a+b+c=0$ hoặc $a=b=c$. Vì $x,y,z>0$ nên $6x+3y-2z=0$. Khi đó, biểu thức $N = [1 - \\frac{0},{6x-3y+2z},]^{2018}, = 1^{2018},=1$. "
+  },
+  {
+    "problem": "Giả sử x, y là hai số thực phân biệt thỏa mãn $\\frac{1},{x^{2},+1},+\\frac{1},{y^{2},+1},=\\frac{2},{xy+1},.$ Tính giá trị của biểu thức $P=\\frac{1},{x^{2},+1},+\\frac{1},{y^{2},+1},+\\frac{2},{xy+1},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta biến đổi được $(x-y)^2(xy-1)=0$. Vì $x \\ne y$ nên $xy=1$. Thay $xy=1$ vào biểu thức P: $P=\\frac{1},{x^2+1},+\\frac{1},{y^2+1},+\\frac{2},{xy+1},=\\frac{1},{x^2+1},+\\frac{1},{(1/x)^2+1},+\\frac{2},{1+1},=\\frac{1},{x^2+1},+\\frac{x^2},{1+x^2},+1=1+1=2$."
+  },
+  {
+    "problem": "Cho $f(x)=\\frac{x^{3},},{1-3x+3x^{2},},.$ Tính giá trị của biểu thức $A=f(\\frac{1},{2012},)+f(\\frac{2},{2012},)+...+f(\\frac{2010},{2012},)+f(\\frac{2011},{2012},)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có nhận xét rằng nếu $x+y=1$ thì $f(x)+f(y)=1$. Áp dụng tính chất này cho các cặp số có tổng bằng 1, ta có $A = \\sum_{k=1},^{1005}, \\left[ f\\left(\\frac{k},{2012},\\right) + f\\left(\\frac{2012-k},{2012},\\right) \\right] + f\\left(\\frac{1006},{2012},\\right)$. Mỗi cặp có tổng là 1, và có 1005 cặp như vậy. Riêng số hạng chính giữa $f(\\frac{1006},{2012},) = f(\\frac{1},{2},) = \\frac{(\\frac{1},{2},)^3},{1-3(\\frac{1},{2},)+3(\\frac{1},{2},)^2}, = \\frac{1/8},{1-3/2+3/4},=\\frac{1/8},{1/4},=\\frac{1},{2},$. Vậy $A=1005+0.5=1005.5$."
+  },
+  {
+    "problem": "Cho x, y, z là các số thực khác 0 thỏa mãn $2017(xy+yz+zx)=0$. Tính giá trị của biểu thức $M=\\frac{yz},{x^{2},},+\\frac{zx},{y^{2},},+\\frac{xy},{z^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $xy+yz+zx=0$. Áp dụng tính chất $a+b+c=0\\implies a^3+b^3+c^3=3abc$. Đặt $a=\\frac{yz},{x^2}, b=\\frac{zx},{y^2}, c=\\frac{xy},{z^2},$. Ta có $a+b+c = \\frac{yz},{x^2},+\\frac{zx},{y^2},+\\frac{xy},{z^2}, = \\frac{y^3z^3+z^3x^3+x^3y^3},{(xyz)^2},$. Mẫu thức chung là $x^2y^2z^2$. Từ $xy+yz+zx=0$, ta có $xy=-yz-zx$. Ta có $M=\\frac{y^3z^3+z^3x^3+x^3y^3},{(xyz)^2},$. Vì $yz+zx+xy=0$ nên $y^3z^3+z^3x^3+x^3y^3=3(yz)(zx)(xy)=3(xyz)^2$. Do đó $M = \\frac{3(xyz)^2},{(xyz)^2},=3$."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $B=x^{5},-3x^{4},-3x^{3},+6x^{2},-20x+2018$ Biết $x+\\sqrt{3},=2$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x+\\sqrt{3},=2\\Rightarrow x-2=\\sqrt{3},\\Rightarrow (x-2)^2=3 \\Rightarrow x^2-4x+4=3 \\Rightarrow x^2-4x+1=0$. Ta có thể rút gọn biểu thức $B$ bằng cách chia $x^5-3x^4-3x^3+6x^2-20x+2018$ cho $x^2-4x+1$."
+  },
+  {
+    "problem": "Cho a và b là các số thực thỏa mãn $0<a<b$ và $a^{3},-2a^{2},b+2ab^{2},-b^{3},=0$. Tính giá trị của biểu thức $B=\\frac{a^{4},-b^{4},},{b^{4},-a^{4},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết $a^3-2a^2b+2ab^2-b^3=0$, ta có $a^3-b^3-2ab(a-b)=0 \\Rightarrow (a-b)(a^2+ab+b^2)-2ab(a-b)=0 \\Rightarrow (a-b)(a^2-ab+b^2)=0$. Vì $a\\ne b$, ta có $a^2-ab+b^2=0$, điều này chỉ xảy ra khi $a=b=0$, mâu thuẫn với giả thiết $0<a<b$. Ta có $B=\\frac{-(b^4-a^4)},{b^4-a^4},=-1$."
+  },
+  {
+    "problem": "Cho các số thực $x,y,z$ thỏa mãn $xy+yz+zx=0$ và $xyz \\ne 0$. Chứng minh rằng: $\\frac{1},{x^{2},+2yz},+\\frac{1},{y^{2},+2zx},+\\frac{1},{z^{2},+2xy},=0$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Từ giả thiết $xy+yz+zx=0$, ta có $2yz=-2xy-2zx$. Do đó $x^2+2yz=x^2-2xy-2zx$. Phân tích thành nhân tử..."
+  },
+  {
+    "problem": "Cho $a^{2017},+b^{2017},=1$ và $a^{2017},+c^{2017},=1$. Tính giá trị của biểu thức $P=a^{2017},+b^{2017},+c^{2017},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $a^{2017},=1-b^{2017},$ và $a^{2017},=1-c^{2017},$. Do đó $1-b^{2017},=1-c^{2017},\\Rightarrow b^{2017},=c^{2017},$. Biểu thức P trở thành $P=1+c^{2017},$."
+  },
+  {
+    "problem": "Cho đa thức $P(x)=x^{3},-6x^{2},+15x-11$ và các số thực $a, b$ thỏa mãn $P(a)=1, P(b)=5$. Tính giá trị của $a+b$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $P(x)=(x-2)^3+x-3$. Với $P(a)=1$, ta có $(a-2)^3+a-3=1\\Rightarrow(a-2)^3+(a-2)=0$. Đặt $m=a-2$, ta có $m^3+m=0\\Rightarrow m(m^2+1)=0\\Rightarrow m=0\\Rightarrow a=2$. Tương tự, với $P(b)=5$, ta có $(b-2)^3+b-3=5\\Rightarrow(b-2)^3+b-8=0$. Đặt $n=b-2$, ta có $n^3+n-6=0\\Rightarrow(n-1)(n^2+n+6)=0$. Vì $n^2+n+6>0$, nên $n=1\\Rightarrow b=3$. Vậy $a+b=2+3=5$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=(x+1)(x+2)(x+3)(x+4)-24$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Nhóm các hạng tử thích hợp: $A=[(x+1)(x+4)][(x+2)(x+3)]-24=(x^2+5x+4)(x^2+5x+6)-24$. Đặt $y=x^2+5x$, ta có $A=(y+4)(y+6)-24=y^2+10y+24-24=y^2+10y=y(y+10)$. Thay $y$ trở lại, ta có $A=(x^2+5x)(x^2+5x+10)=x(x+5)(x^2+5x+10)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^{2},+x+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có $x^2+x+1=(x+1/2)^2+3/4 > 0$ nên đa thức không có nghiệm thực và không thể phân tích thành nhân tử với hệ số thực."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^3-x^2-x-2$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có thể đoán nghiệm $x=2$. Thay $x=2$ vào đa thức ta có $2^3-2^2-2-2=8-4-2-2=0$. Vậy đa thức có nhân tử $(x-2)$. Sử dụng phương pháp chia đa thức hoặc tách hạng tử, ta có $x^3-x^2-x-2=x^3-2x^2+x^2-2x+x-2=x^2(x-2)+x(x-2)+(x-2)=(x-2)(x^2+x+1)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^4+x^2+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có thể thêm bớt hạng tử để sử dụng hằng đẳng thức: $A=x^4+2x^2+1-x^2=(x^2+1)^2-x^2=(x^2+1-x)(x^2+1+x)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^8+x^4+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Tương tự bài trên, ta có $A=x^8+2x^4+1-x^4=(x^4+1)^2-(x^2)^2=(x^4+1-x^2)(x^4+1+x^2)=(x^4-x^2+1)(x^4+x^2+1)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^4-16x^2+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có thể thêm bớt hạng tử: $A=x^4-2x^2+1-14x^2=(x^2-1)^2-14x^2$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=(x+1)(x+2)(x+3)(x+4)+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Tương tự bài toán đã giải, ta có $A=[(x+1)(x+4)][(x+2)(x+3)]+1=(x^2+5x+4)(x^2+5x+6)+1$. Đặt $y=x^2+5x$, ta có $A=(y+4)(y+6)+1=y^2+10y+24+1=y^2+10y+25=(y+5)^2$. Thay $y$ trở lại: $A=(x^2+5x+5)^2$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^4+4$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta thêm bớt hạng tử để tạo hằng đẳng thức: $A=x^4+4x^2+4-4x^2=(x^2+2)^2-(2x)^2=(x^2+2-2x)(x^2+2+2x)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=(x-y)^2(x+y-z)^2+(y-z)^2(x+y-z)^2-(z-x)^2(x+y-z)^2$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Đặt nhân tử chung $(x+y-z)^2$: $A=(x+y-z)^2[(x-y)^2+(y-z)^2-(z-x)^2]$."
+  },
+  {
+    "problem": "Chứng minh rằng $x^{3},+y^{3},+z^{3},=3xyz$ nếu $x+y+z=0$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Ta có $x^3+y^3+z^3-3xyz=(x+y+z)(x^2+y^2+z^2-xy-yz-zx)$. Vì $x+y+z=0$ nên $x^3+y^3+z^3-3xyz=0$, suy ra $x^3+y^3+z^3=3xyz$."
+  },
+  {
+    "problem": "Cho các số thực $a, b, c$ thỏa mãn $a+b+c=0$. Chứng minh rằng $a^3+b^3+c^3-3abc=0$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Ta có $a+b+c=0 \\implies a+b=-c \\implies (a+b)^3=-c^3 \\implies a^3+b^3+3ab(a+b)=-c^3 \\implies a^3+b^3+3ab(-c)=-c^3 \\implies a^3+b^3+c^3=3abc$. "
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $A=x^{2017},+y^{2017},$ biết $x+y=1, x^2+y^2=2$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x+y=1$ và $x^2+y^2=2$, ta có $x^2+y^2=(x+y)^2-2xy=2\\Rightarrow 1^2-2xy=2\\Rightarrow 2xy=-1\\Rightarrow xy=-1/2$. Do đó x, y là nghiệm của phương trình $t^2-t-1/2=0$. Ta có thể tìm $x^{2017},+y^{2017},$ bằng phương pháp quy nạp."
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $A=x^{2},y+xy^{2},+x^{2},z+xz^{2},+y^{2},z+yz^{2},+3xyz$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có $x^2y+xy^2+x^2z+xz^2+y^2z+yz^2+3xyz = (x^2y+xy^2+xyz)+(x^2z+y^2z+xyz)+(xz^2+yz^2+xyz)$. Nhóm nhân tử chung: $xy(x+y+z)+z(x^2+y^2+xy+xz+yz)+...$"
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $A=x^{3},+y^{3},+z^{3},-3xyz$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Đây là một hằng đẳng thức nổi tiếng: $x^3+y^3+z^3-3xyz=(x+y+z)(x^2+y^2+z^2-xy-yz-zx)$."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $A=\\frac{x^{2},+y^{2},},{x^{2},-y^{2},},+\\frac{2xy},{x^{2},-y^{2},},$, biết $x+y=3, xy=2$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $A=\\frac{x^2+y^2+2xy},{x^2-y^2},=\\frac{(x+y)^2},{(x-y)(x+y)},=\\frac{x+y},{x-y},$. Ta có $(x-y)^2=(x+y)^2-4xy=3^2-4(2)=1\\Rightarrow x-y=\\pm1$. Vậy $A=\\frac{3},{1},=3$ hoặc $A=\\frac{3},{-1},=-3$."
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $x^4+x^3-4x^2+x+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Đây là dạng đa thức đối xứng. Chia cả hai vế cho $x^2$ và đặt $y=x+1/x$. Đa thức trở thành $x^2+x-4+1/x+1/x^2=x^2+1/x^2+x+1/x-4=(x+1/x)^2-2+x+1/x-4=y^2+y-6=(y-2)(y+3)$. Thay $y$ trở lại, ta có $(x+1/x-2)(x+1/x+3)=(\\frac{x^2-2x+1},{x},)(\\frac{x^2+3x+1},{x},)=\\frac{(x-1)^2(x^2+3x+1)},{x^2},$."
+  },
+  {
+    "problem": "Chứng minh rằng $n^3+2n$ chia hết cho 3 với mọi số nguyên dương $n$.",
+    "problem_type": "Chứng minh bài toán chia hết",
+    "solution": "Áp dụng phương pháp quy nạp toán học. Với $n=1$, ta có $1^3+2(1)=3$ chia hết cho 3. Giả sử mệnh đề đúng với $n=k$, tức là $k^3+2k$ chia hết cho 3. Ta cần chứng minh $(k+1)^3+2(k+1)$ chia hết cho 3. Ta có $(k+1)^3+2(k+1)=k^3+3k^2+3k+1+2k+2=(k^3+2k)+3k^2+3k+3=(k^3+2k)+3(k^2+k+1)$. Vì $k^3+2k$ chia hết cho 3 và $3(k^2+k+1)$ chia hết cho 3 nên tổng của chúng cũng chia hết cho 3. Vậy mệnh đề được chứng minh."
+  },
+  {
+    "problem": "Chứng minh rằng $n^{2},+n+1$ không chia hết cho 4 với mọi số nguyên dương $n$.",
+    "problem_type": "Chứng minh bài toán chia hết",
+    "solution": "Xét hai trường hợp của $n$: $n=2k$ và $n=2k+1$. TH1: $n=2k$, $n^2+n+1=(2k)^2+2k+1=4k^2+2k+1=2(2k^2+k)+1$. Số này chia 4 dư 1 hoặc 3. TH2: $n=2k+1$, $n^2+n+1=(2k+1)^2+(2k+1)+1=4k^2+4k+1+2k+2=4k^2+6k+3=4k^2+4k+2k+3=4(k^2+k)+2k+3$. Số này chia 4 dư 3 hoặc 1. Do đó $n^2+n+1$ không chia hết cho 4."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^{2},y+xy^{2},+x^{2},z+xz^{2},+y^{2},z+yz^{2},+2xyz$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$A=(x+y)(y+z)(z+x)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^{2},(y-z)+y^{2},(z-x)+z^{2},(x-y)$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Biểu thức này là một hằng đẳng thức, ta có $A=-(x-y)(y-z)(z-x)$."
+  },
+  {
+    "problem": "Chứng minh rằng $a(b^{2},-c^{2},)+b(c^{2},-a^{2},)+c(a^{2},-b^{2},)=-(a-b)(b-c)(c-a)$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Biến đổi vế trái, ta được $a(b-c)(b+c)+b(c-a)(c+a)+c(a-b)(a+b)$. Đặt $a=b$, vế trái bằng 0, do đó $(a-b)$ là nhân tử. Tương tự với $(b-c)$ và $(c-a)$."
+  },
+  {
+    "problem": "Cho các số thực $a, b, c$ khác 0 và $a+b+c=0$. Tính $P=\\frac{a^{2},},{a^{2},-b^{2},-c^{2},},+\\frac{b^{2},},{b^{2},-c^{2},-a^{2},},+\\frac{c^{2},},{c^{2},-b^{2},-a^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $a+b+c=0$, ta có $a^2-b^2-c^2=2bc$. Tương tự với các mẫu thức còn lại, biểu thức $P=\\frac{a^{2},},{2bc},+\\frac{b^{2},},{2ac},+\\frac{c^{2},},{2ab},=\\frac{a^{3},+b^{3},+c^{3},},{2abc},$. Vì $a+b+c=0$ nên $a^3+b^3+c^3=3abc$. Do đó $P=\\frac{3abc},{2abc},=\\frac{3},{2},$."
+  },
+  {
+    "problem": "Cho x, y, z đôi một khác nhau và $\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},=0$. Tính $A=\\frac{yz},{x^{2},+2yz},+\\frac{xz},{y^{2},+2xz},+\\frac{xy},{z^{2},+2xy},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},=0\\Rightarrow xy+yz+zx=0$. Biến đổi mẫu thức đầu tiên: $x^2+2yz=x^2-xy-zx+yz=(x-y)(x-z)$. Tương tự với các mẫu thức còn lại, ta được $A=1$."
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $A=x^{5},+x-1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có $A=x^5-x^2+x^2+x-1=x^2(x^3-1)+(x^2+x-1)=x^2(x-1)(x^2+x+1)+x^2+x-1$. Hơi phức tạp, hãy thử cách khác: $A=x^5-x^3+x^3+x-1=x^3(x^2-1)+x^3+x-1=x^3(x-1)(x+1)+x^3+x-1$."
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $A=x^{7},+x^{5},+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có $A=x^7+x^5+x^3-x^3+1=x^5(x^2+1)+x^3-x^3+1$."
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $x^5+x+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$x^5+x+1=x^5-x^2+x^2+x+1=x^2(x^3-1)+x^2+x+1=x^2(x-1)(x^2+x+1)+(x^2+x+1)=(x^2+x+1)(x^3-x^2+1)$."
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $A=a^4+4b^4$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$A=a^4+4a^2b^2+4b^4-4a^2b^2=(a^2+2b^2)^2-(2ab)^2=(a^2-2ab+2b^2)(a^2+2ab+2b^2)$."
+  },
+  {
+    "problem": "Cho $a+b+c=0$. Rút gọn $A=(a^{2},+b^{2},-c^{2},)/(a^{2},+b^{2},+c^{2},-ab-bc-ca)$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "Vì $a+b+c=0$ nên $a^2-b^2-c^2=(a-b-c)(a+b+c)=-2bc$. Biểu thức $a^{2},+b^{2},+c^{2},-ab-bc-ca=(a-b)^2+(b-c)^2+(c-a)^2$."
+  },
+  {
+    "problem": "Cho $\\frac{x},{a},+\\frac{y},{b},+\\frac{z},{c},=1$ và $\\frac{a},{x},+\\frac{b},{y},+\\frac{c},{z},=0$. Tính $A=\\frac{x^{2},},{a^{2},},+\\frac{y^{2},},{b^{2},},+\\frac{z^{2},},{c^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $(\\frac{x},{a},+\\frac{y},{b},+\\frac{z},{c},)^2=1^2=1\\Rightarrow \\frac{x^2},{a^2},+\\frac{y^2},{b^2},+\\frac{z^2},{c^2},+2(\\frac{xy},{ab},+\\frac{yz},{bc},+\\frac{zx},{ca},)=1$. Từ giả thiết thứ hai, ta có $\\frac{aby+bcz+cax},{abc},=0\\Rightarrow aby+bcz+cax=0$. Do đó $A=1$."
+  },
+  {
+    "problem": "Cho x, y, z là ba số thực khác 0 thỏa mãn $x+y+z=0$. Chứng minh rằng $\\frac{1},{x^2},+\\frac{1},{y^2},+\\frac{1},{z^2},=(\\frac{1},{x+y+z},)^2$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Từ $x+y+z=0\\Rightarrow x+y=-z$. Ta có $\\frac{1},{x^2},+\\frac{1},{y^2},+\\frac{1},{z^2},=(\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},)^2-2(\\frac{1},{xy},+\\frac{1},{yz},+\\frac{1},{zx},)=...$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=(x+y+z)^3-x^3-y^3-z^3$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Đặt $u=x+y, v=z$. Ta có $(u+v)^3-(u^3+v^3)=3uv(u+v)=3(x+y)z(x+y+z)=3(x+y)(y+z)(z+x)$."
+  },
+  {
+    "problem": "Cho $x^{2},-4x+1=0$. Tính $A=x^{5},+\\frac{1},{x^{5},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x^2-4x+1=0$ ta có $x+1/x=4$. Ta có $x^5+1/x^5=(x^2+1/x^2)(x^3+1/x^3)-(x+1/x)$. Ta tính được $x^2+1/x^2=14$ và $x^3+1/x^3=52$. Do đó $A=14*52-4=724$."
+  },
+  {
+    "problem": "Cho $a+b+c=0$. Chứng minh rằng $a^3+b^3+c^3=3abc$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Đây là một hằng đẳng thức cơ bản. Từ $a+b=-c$, ta có $(a+b)^3=-c^3\\Rightarrow a^3+b^3+3ab(a+b)=-c^3\\Rightarrow a^3+b^3-3abc=-c^3\\Rightarrow a^3+b^3+c^3=3abc$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^4+x^2+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$A=x^4+2x^2+1-x^2=(x^2+1)^2-x^2=(x^2-x+1)(x^2+x+1)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^3-x^2-x-2$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có thể đoán nghiệm $x=2$. Sau đó chia đa thức cho $(x-2)$, ta được $A=(x-2)(x^2+x+1)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^4-16x^2+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$A=x^4-2x^2+1-14x^2=(x^2-1)^2-14x^2$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=(x+1)(x+2)(x+3)(x+4)+1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$A=[(x+1)(x+4)][(x+2)(x+3)]+1=(x^2+5x+4)(x^2+5x+6)+1$. Đặt $y=x^2+5x$, ta có $A=(y+4)(y+6)+1=y^2+10y+25=(y+5)^2=(x^2+5x+5)^2$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $A=x^4+4$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$A=x^4+4x^2+4-4x^2=(x^2+2)^2-(2x)^2=(x^2+2-2x)(x^2+2+2x)$."
+  },
+  {
+    "problem": "Chứng minh rằng $n^3+2n$ chia hết cho 3 với mọi số nguyên dương $n$.",
+    "problem_type": "Chứng minh bài toán chia hết",
+    "solution": "Ta có $n^3+2n = n(n^2+2)=n(n^2-1+3)=n(n-1)(n+1)+3n$. Vì $(n-1)n(n+1)$ là tích của 3 số nguyên liên tiếp nên chia hết cho 3. Và $3n$ cũng chia hết cho 3. Do đó, tổng của chúng chia hết cho 3."
+  },
+  {
+    "problem": "Chứng minh rằng $n^{2},+n+1$ không chia hết cho 4 với mọi số nguyên dương $n$.",
+    "problem_type": "Chứng minh bài toán chia hết",
+    "solution": "Xét hai trường hợp: n chẵn ($n=2k$) và n lẻ ($n=2k+1$). Nếu $n=2k$, $n^2+n+1=4k^2+2k+1$ (chia 4 dư 1). Nếu $n=2k+1$, $n^2+n+1=(2k+1)^2+(2k+1)+1=4k^2+4k+1+2k+1+1=4k^2+6k+3$ (chia 4 dư 3)."
+  },
+  {
+    "problem": "Cho các số thực $a, b, c$ thỏa mãn $a+b+c=0, ab+bc+ca=0$. Tính $A=(a-1)^{2015},+b^{2014},+(c+1)^{2013},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $a^2+b^2+c^2=(a+b+c)^2-2(ab+bc+ca)=0^2-2(0)=0$. Vì $a,b,c$ là số thực nên $a=b=c=0$. Thay vào A, ta có $A=(-1)^{2015},+0^{2014},+1^{2013},=-1+0+1=0$."
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $A=x^3-x^2-x-2$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "Ta có $A=x^3-8-x^2-x+6=(x-2)(x^2+2x+4)-(x-2)(x+3)=(x-2)(x^2+2x+4-x-3)=(x-2)(x^2+x+1)$."
+  },
+  {
+    "problem": "Phân tích đa thức thành nhân tử: $A=x^4-5x^2+4$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$A=(x^2-1)(x^2-4)=(x-1)(x+1)(x-2)(x+2)$."
+  },
+  {
+    "problem": "Chứng minh rằng $A=a^{2},+b^{2},+c^{2},$ không âm với mọi số thực $a, b, c$.",
+    "problem_type": "Chứng minh bất đẳng thức",
+    "solution": "Ta có $a^{2}, b^{2}, c^{2},$ luôn không âm với mọi số thực $a, b, c$. Do đó $A=a^{2},+b^{2},+c^{2},\\ge0$."
+  },
+  {
+    "problem": "Chứng minh rằng $A=a^{2},-2ab+b^{2},$ không âm với mọi số thực $a, b$.",
+    "problem_type": "Chứng minh bất đẳng thức",
+    "solution": "Ta có $A=a^{2},-2ab+b^{2},=(a-b)^{2},$. Bình phương của một số thực luôn không âm, do đó $A\\ge0$."
+  },
+  {
+    "problem": "Chứng minh rằng $A=x^2-x+1$ luôn dương với mọi số thực x.",
+    "problem_type": "Chứng minh bất đẳng thức",
+    "solution": "Ta có $A=x^2-x+1=x^2-x+\\frac{1},{4},+\\frac{3},{4},=(x-\\frac{1},{2},)^2+\\frac{3},{4},$. Vì $(x-\\frac{1},{2},)^2\\ge0$ nên $A\\ge\\frac{3},{4},>0$."
+  },
+  {
+    "problem": "Rút gọn biểu thức $A=\\frac{x^2-y^2-z^2-2yz},{x^2+y^2-z^2+2xy},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "$A=\\frac{x^2-(y+z)^2},{(x+y)^2-z^2},=\\frac{(x-y-z)(x+y+z)},{(x+y-z)(x+y+z)},=\\frac{x-y-z},{x+y-z},$."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $A=\\frac{1},{a^2+b^2-c^2},+\\frac{1},{b^2+c^2-a^2},+\\frac{1},{c^2+a^2-b^2},$ biết $a,b,c$ là các số thực khác 0 và $a+b+c=0$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $a+b+c=0$, ta có $a^2+b^2-c^2=-2ab$, $b^2+c^2-a^2=-2bc$, $c^2+a^2-b^2=-2ac$. Thay vào A ta được $A=\\frac{1},{-2ab},+\\frac{1},{-2bc},+\\frac{1},{-2ac},=\\frac{c+a+b},{-2abc},=\\frac{0},{-2abc},=0$."
+  },
+  {
+    "problem": "Cho ba số a,b,c từng đôi một khác nhau và thỏa mãn: $(a+b+c)^{2},=a^{2},+b^{2},+c^{2},$. Rút gọn biểu thức $C=\\frac{a^{2},},{a^{2},+2bc},+\\frac{b^{2},},{b^{2},+2ac},+\\frac{c^{2},},{c^{2},+2ab},$",
+    "problem_type": "Rút gọn biểu thức",
+    "solution": "Từ giả thiết $(a+b+c)^2=a^2+b^2+c^2$, ta suy ra $ab+bc+ca=0$. Ta có $a^2+2bc=a^2+2bc-(ab+bc+ca)=(a-b)(a-c)$. Tương tự $b^2+2ac=(b-a)(b-c)$ và $c^2+2ab=(c-a)(c-b)$. Thay vào biểu thức C, ta có $C=1$."
+  },
+  {
+    "problem": "Biết $a^{3},+b^{3},+c^{3},=3abc$ và $a+b+c\\ne0$. Tính $A=\\frac{a^{2},+b^{2},+c^{2},},{(a+b+c)^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $a^3+b^3+c^3-3abc=0$, ta có $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=0$. Vì $a+b+c\\ne0$, nên $a^2+b^2+c^2-ab-bc-ca=0\\Rightarrow(a-b)^2+(b-c)^2+(c-a)^2=0\\Rightarrow a=b=c$. Thay vào biểu thức A, ta được $A=\\frac{1},{3},$."
+  },
+  {
+    "problem": "Tính $A=\\frac{bc(y-z)^{2},+ac(z-x)^{2},+ab(x-y)^{2},},{ax^{2},+by^{2},+cz^{2},},$ biết $\\begin{cases},ax+by+cz=0\\\\ a+b+c=25\\end{cases},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $(ax+by+cz)^2=0$, ta có $a^2x^2+b^2y^2+c^2z^2+2(abxy+acxz+bcyz)=0$. Tử số của A có thể biến đổi thành $(a+b+c)(ax^2+by^2+cz^2)$. Thay vào biểu thức A, ta được $A=a+b+c=25$."
+  },
+  {
+    "problem": "Cho $x^{2},-4x+1=0$. Tính $A=x^{5},+\\frac{1},{x^{5},},$ và $B=x^{7},+\\frac{1},{x^{7},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x^2-4x+1=0$, chia cả hai vế cho x (vì $x\\ne0$), ta có $x+\\frac{1},{x},=4$. Ta tính được $x^2+\\frac{1},{x^2},=14$ và $x^3+\\frac{1},{x^3},=52$. Do đó $A=724$. Tương tự, ta tính được $B$."
+  },
+  {
+    "problem": "Cho $\\frac{x},{x^{2},-x+1},=2008$. Tính $M=\\frac{x^{2},},{x^{4},+x^{2},+1},$ và $N=\\frac{x^{2},},{x^{4},-x^{2},+1},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $x=2008(x^2-x+1)$. Ta có $x^4+x^2+1=(x^2-x+1)(x^2+x+1)$. Từ đó, ta tính được $M=\\frac{2008^{2},},{4017},$ và $N=\\frac{M},{1-2M},$."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $A=(\\frac{a-b},{c},+\\frac{b-c},{a},+\\frac{c-a},{b},)(\\frac{c},{a-b},+\\frac{a},{b-c},+\\frac{b},{a-c},)$. Biết $a+b+c=0$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Đặt $M=\\frac{a-b},{c},+\\frac{b-c},{a},+\\frac{c-a},{b},$. Áp dụng $a+b=-c$ ta được $A=3+2\\frac{a^3+b^3+c^3},{abc},$. Vì $a+b+c=0$ nên $a^3+b^3+c^3=3abc$. Thay vào ta có $A=3+2\\frac{3abc},{abc},=9$."
+  },
+  {
+    "problem": "Tính giá trị biểu thức $P=\\frac{x+2xy+1},{x+xy+xz+1},+\\frac{y+2yz+1},{y+yz+yx+1},+\\frac{z+2zx+1},{z+zx+zy+1},$ biết $xyz=1$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Thay $xyz=1$ vào các mẫu thức và rút gọn, ta được $P=\\frac{y+1},{y+1},+\\frac{1+z},{1+z},+\\frac{1+x},{x+1},=3$."
+  },
+  {
+    "problem": "Cho $a^{3},+b^{3},+c^{3},=3abc,(a,b,c\\ne0)$. Tính $P=(1+\\frac{a},{b},)(1+\\frac{b},{c},)(1+\\frac{c},{a},)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $a^3+b^3+c^3=3abc$, ta có hai trường hợp: $a+b+c=0$ hoặc $a=b=c$. Nếu $a+b+c=0$, $P=-1$. Nếu $a=b=c$, $P=8$."
+  },
+  {
+    "problem": "Cho $a^{3},b^{3},+b^{3},c^{3},+c^{3},a^{3},=3a^{2},b^{2},c^{2},$. Tính $A=(1+\\frac{a},{b},)(1+\\frac{b},{c},)(1+\\frac{c},{a},)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Đặt $ab=x, bc=y, ca=z$. Ta có $x^3+y^3+z^3=3xyz$, suy ra $x+y+z=0$ hoặc $x=y=z$. Nếu $x+y+z=0$, ta có $A=-1$. Nếu $x=y=z$, ta có $A=8$."
+  },
+  {
+    "problem": "Cho x, y, $z\\ne0$, thỏa mãn: $x+y+z=xyz$ và $\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},=\\sqrt{3},$. Tính $A=\\frac{1},{x^{2},},+\\frac{1},{y^{2},},+\\frac{1},{z^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Bình phương giả thiết thứ hai, ta có $(\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},)^2=3$. Khai triển ta được $\\frac{1},{x^2},+\\frac{1},{y^2},+\\frac{1},{z^2},+2(\\frac{xy+yz+zx},{xyz},)=3$. Vì $x+y+z=xyz$, nên $A+2=3 \\Rightarrow A=1$."
+  },
+  {
+    "problem": "Cho a,b,c thỏa mãn: $a+b+c=0,ab+bc+ca=0$[cite: 351]. Tính $A=(a-1)^{2015},+b^{2014},+(c+1)^{2013},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $a+b+c=0$ và $ab+bc+ca=0$, ta có $(a+b+c)^2=a^2+b^2+c^2+2(ab+bc+ca)\\Rightarrow a^2+b^2+c^2=0$. Do a,b,c là số thực nên $a=b=c=0$. Thay vào A, ta được $A=(-1)^{2015},+0^{2014},+(1)^{2013},=-1+0+1=0$."
+  },
+  {
+    "problem": "Cho x, y, z là ba số thỏa mãn $xyz=1$ và $x+y+z=\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},$. Tính $P=(x^{19},-1)(y^{5},-1)(z^{1890},-1)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x+y+z=\\frac{1},{x},+\\frac{1},{y},+\\frac{1},{z},$, ta có $x+y+z=\\frac{yz+xz+xy},{xyz},=yz+xz+xy$ (vì $xyz=1$). Do đó $(x-1)(y-1)(z-1)=xyz-(xy+yz+zx)+(x+y+z)-1=1-(x+y+z)+(x+y+z)-1=0$. Suy ra một trong ba số x, y, z bằng 1. Do đó $P=0$."
+  },
+  {
+    "problem": "Cho $x^{2},+y^{2},+z^{2},+\\frac{1},{x^{2},},+\\frac{1},{y^{2},},+\\frac{1},{z^{2},},=6$. Tính $A=x^{2012},+y^{2013},+z^{2014},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Biểu thức có thể viết lại thành $(x^2+\\frac{1},{x^2},-2)+(y^2+\\frac{1},{y^2},-2)+(z^2+\\frac{1},{z^2},-2)=0\\Leftrightarrow(x-\\frac{1},{x},)^2+(y-\\frac{1},{y},)^2+(z-\\frac{1},{z},)^2=0$. Vì các số thực dương nên $x-\\frac{1},{x},=0, y-\\frac{1},{y},=0, z-\\frac{1},{z},=0$. Suy ra $x^2=1, y^2=1, z^2=1$, tức là $x,y,z\\in\\{1,-1\\},$. Khi đó $A=3$ hoặc $A=1$."
+  },
+  {
+    "problem": "Cho các số thực dương thỏa mãn $a^{100},+b^{100},=a^{101},+b^{101},=a^{102},+b^{102},$[cite: 372]. Tính $P=a^{2015},+b^{2015},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $a^{100},(a-1)+b^{100},(b-1)=0$ và $a^{101},(a-1)+b^{101},(b-1)=0$. Trừ hai vế của hai phương trình này, ta có $a^{100},(a-1)^2+b^{100},(b-1)^2=0$. Vì a, b là số thực dương nên $(a-1)^2=0$ và $(b-1)^2=0$, suy ra $a=1, b=1$. Khi đó $P=1^{2015},+1^{2015},=2$."
+  },
+  {
+    "problem": "Cho a,b,c đôi một khác nhau, thỏa mãn $ab+bc+ca=1$. Tính $B=\\frac{(a^{2},+2bc-1)(b^{2},+2ca-1)(c^{2},+2ab-1)},{(a-b)^{2},(b-c)^{2},(c-a)^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $a^2+2bc-1=a^2+2bc-(ab+bc+ca)=a^2+bc-ab-ac=(a-b)(a-c)$. Tương tự $b^2+2ca-1=(b-a)(b-c)$ và $c^2+2ab-1=(c-a)(c-b)$. Thay vào biểu thức B, ta được $B=-1$."
+  },
+  {
+    "problem": "Cho $x^{2},+\\frac{1},{x^{2},},=2$ và $x>0$. Tính $A=\\frac{(x+\\frac{1},{x},)^{6},-(x^{8},+\\frac{1},{x^{8},},)-2},{(x+\\frac{1},{x},)^{3},+(x^{2},+\\frac{1},{x^{3},},)},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x^2+\\frac{1},{x^2},=2$, ta có $(x+\\frac{1},{x},)^2=4\\Rightarrow x+\\frac{1},{x},=2$ (vì $x>0$). Khi đó $x=1$. Thay $x=1$ vào biểu thức A, ta được $A=\\frac{2^6-2-2},{2^3+2},=6$."
+  },
+  {
+    "problem": "Cho các số thực dương thỏa mãn $2x^{3},+\\frac{1},{4},y^{3},-xyz=-\\frac{2},{27},z^{3},$. Tính giá trị của biểu thức: $N=[1-\\frac{6x+3y-2z},{6x-3y+2z},]^{2018},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $(6x)^3+(3y)^3+(2z)^3-3(6x)(3y)(-2z)=0$. Áp dụng hằng đẳng thức $a^3+b^3+c^3-3abc=0\\Leftrightarrow a+b+c=0$ hoặc $a=b=c$. Đặt $a=6x, b=3y, c=2z$. Vì x,y,z dương nên $a,b,c>0$, do đó $a+b+c\\ne0$. Suy ra $a=b=c$, tức là $6x=3y=2z$. Thay vào biểu thức N, ta được $N=0$."
+  },
+  {
+    "problem": "Cho $a-b=3$. Tính giá trị của biểu thức $A=a^{2},(a+1)-b^{2},(b-1)-11ab+2015$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "$A=a^3-b^3+a^2+b^2-11ab+2015=(a-b)(a^2+ab+b^2)+a^2+b^2-11ab+2015=3(a^2+ab+b^2)+a^2+b^2-11ab+2015=4(a^2-2ab+b^2)+2015=4(a-b)^2+2015=4(3)^2+2015=2051$."
+  },
+  {
+    "problem": "Giả sử x, y là hai số thực phân biệt thỏa mãn $\\frac{1},{x^{2},+1},+\\frac{1},{y^{2},+1},=\\frac{2},{xy+1},$. Tính giá trị của biểu thức $P=\\frac{1},{x^{2},+1},+\\frac{1},{y^{2},+1},+\\frac{2},{xy+1},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta biến đổi tương đương để có $(x-y)^2(xy-1)=0$. Vì $x\\ne y$ nên $xy=1$. Thay $xy=1$ vào biểu thức P, ta có $P=\\frac{1},{x^2+1},+\\frac{1},{y^2+1},+\\frac{2},{1+1},=\\frac{1},{x^2+1},+\\frac{y^2},{1+y^2},+1=\\frac{1},{x^2+1},+\\frac{1/x^2},{1+1/x^2},+1=2$."
+  },
+  {
+    "problem": "Cho $f(x)=\\frac{x^{3},},{1-3x+3x^{2},},$. Tính giá trị của biểu thức $A=f(\\frac{1},{2012},)+f(\\frac{2},{2012},)+...+f(\\frac{2010},{2012},)+f(\\frac{2011},{2012},)$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có nhận xét: nếu $x+y=1$ thì $f(x)+f(y)=1$. Áp dụng tính chất này cho các cặp số có tổng bằng 1, ta có $A=1005+f(\\frac{1006},{2012},)=1005+f(\\frac{1},{2},)=1005+0.5=1005.5$."
+  },
+  {
+    "problem": "Cho x, y, z là các số thực khác 0 thỏa mãn $2017(xy+yz+zx)=0$. Tính giá trị của biểu thức $M=\\frac{yz},{x^{2},},+\\frac{zx},{y^{2},},+\\frac{xy},{z^{2},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $xy+yz+zx=0$. Biểu thức M có thể được viết là $M=\\frac{(yz)^3+(zx)^3+(xy)^3},{(xyz)^2},$. Vì $yz+zx+xy=0$, áp dụng hằng đẳng thức $a^3+b^3+c^3=3abc$ khi $a+b+c=0$, ta có $(yz)^3+(zx)^3+(xy)^3=3(yz)(zx)(xy)=3(xyz)^2$. Do đó $M=\\frac{3(xyz)^2},{(xyz)^2},=3$."
+  },
+  {
+    "problem": "Tính giá trị của biểu thức $B=x^{5},-3x^{4},-3x^{3},+6x^{2},-20x+2018$ Biết $x+\\sqrt{3},=2$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ $x+\\sqrt{3},=2$, ta có $x-2=-\\sqrt{3},\\Rightarrow(x-2)^2=3\\Rightarrow x^2-4x+1=0$. Ta có thể viết B dưới dạng $B=(x^2-4x+1)(x^3+x^2+2x-12)+2006-2x+2018$. "
+  },
+  {
+    "problem": "Cho a và b là các số thực thỏa mãn $0<a<b$ và $3a^{2},-2ab+3b^{2},=6$. Tính giá trị của biểu thức $B=\\frac{a^{4},+b^{4},},{a^{4},-b^{4},},$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết $3a^2-2ab+3b^2=6$, ta có $B=\\frac{a^{4},+b^{4},},{a^{4},-b^{4},},$."
+  },
+  {
+    "problem": "Cho các số thực x, y, z thỏa mãn $xy+yz+zx=0$ và $xyz \\ne 0$. Chứng minh rằng $\\frac{1},{x^{2},+2yz},+\\frac{1},{y^{2},+2zx},+\\frac{1},{z^{2},+2xy},=0$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Từ $xy+yz+zx=0$, ta có $yz=-xy-zx$. Thay vào mẫu thức thứ nhất: $x^2+2yz=x^2+yz+yz=x^2+yz-xy-zx=(x-y)(x-z)$. Tương tự $y^2+2zx=(y-x)(y-z)$ và $z^2+2xy=(z-x)(z-y)$. Thay vào biểu thức, ta có tổng bằng 0."
+  },
+  {
+    "problem": "Cho x, y, z là các số thực khác 0 thỏa mãn $x^2+y^2+z^2+2xy+2yz+2zx=4(x+y+z)$. Tính giá trị của biểu thức $A=x^2+y^2+z^2$",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Từ giả thiết, ta có $(x+y+z)^2=4(x+y+z)$. Do đó, $x+y+z=0$ hoặc $x+y+z=4$. Biểu thức A là $x^2+y^2+z^2=(x+y+z)^2-2(xy+yz+zx)$. "
+  },
+  {
+    "problem": "Cho a,b,c,x,y,z là các số thực khác 0 thỏa mãn $\\frac{a},{x},+\\frac{b},{y},+\\frac{c},{z},=0$. Chứng minh rằng $\\frac{a^2},{x^2},+\\frac{b^2},{y^2},+\\frac{c^2},{z^2},=2(\\frac{ab},{xy},+\\frac{bc},{yz},+\\frac{ca},{zx},)$",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Từ giả thiết $\\frac{a},{x},+\\frac{b},{y},+\\frac{c},{z},=0$, ta có $(\\frac{a},{x},+\\frac{b},{y},+\\frac{c},{z},)^2=0$. Khai triển ta được $\\frac{a^2},{x^2},+\\frac{b^2},{y^2},+\\frac{c^2},{z^2},+2(\\frac{ab},{xy},+\\frac{bc},{yz},+\\frac{ca},{zx},)=0$. Chuyển vế, ta được đẳng thức cần chứng minh."
+  },
+  {
+    "problem": "Cho $a,b,c$ là các số thực thỏa mãn $a^2+b^2+c^2=1$. Tính giá trị của biểu thức $P=a^2+b^2+c^2+ab+bc+ca$ khi $a+b+c=0$.",
+    "problem_type": "Tính giá trị biểu thức",
+    "solution": "Ta có $P=a^2+b^2+c^2+(ab+bc+ca)$. Vì $a+b+c=0$ nên $(a+b+c)^2=0\\Rightarrow a^2+b^2+c^2+2(ab+bc+ca)=0$. Từ đó $1+2(ab+bc+ca)=0\\Rightarrow ab+bc+ca=-\\frac{1},{2},$. Thay vào P, ta được $P=1-\\frac{1},{2},=\\frac{1},{2},$."
+  },
+  {
+    "problem": "Cho $x,y,z$ thỏa mãn $xy+yz+zx=0$. Chứng minh rằng $(x^2+y^2+z^2)(x+y+z)^2=x^4+y^4+z^4$.",
+    "problem_type": "Chứng minh đẳng thức",
+    "solution": "Từ $xy+yz+zx=0$, ta có $(x+y+z)^2=x^2+y^2+z^2+2(xy+yz+zx)=x^2+y^2+z^2$. Ta cũng có $(x^2+y^2+z^2)^2=x^4+y^4+z^4+2(x^2y^2+y^2z^2+z^2x^2)$. Vì $xy+yz+zx=0$, ta có $(xy+yz+zx)^2=x^2y^2+y^2z^2+z^2x^2+2xyz(x+y+z)=0$, suy ra $x^2y^2+y^2z^2+z^2x^2=-2xyz(x+y+z)$. "
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $x^4+x^2y^2+y^4$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$x^4+x^2y^2+y^4=x^4+2x^2y^2+y^4-x^2y^2=(x^2+y^2)^2-(xy)^2=(x^2+y^2-xy)(x^2+y^2+xy)$."
+  },
+  {
+    "problem": "Phân tích đa thức sau thành nhân tử: $a^4+2a^3+a^2-1$",
+    "problem_type": "Phân tích đa thức thành nhân tử",
+    "solution": "$a^4+2a^3+a^2-1=a^2(a^2+2a+1)-1=a^2(a+1)^2-1^2=[a(a+1)-1][a(a+1)+1]=(a^2+a-1)(a^2+a+1)$."
+  }
+]
